@@ -1,0 +1,179 @@
+## Paired difference and ratio [95% interval] per seed (42 | 20260909 | 31415927), every pre-registered comparison of Experiment D
+### (i) history ablation ((i) history ablation, retrieval on): all counted items
+GPT-J-6B | replies_on vs full_on | -0.155 [-0.395, +0.050] 0.76 [0.52, 1.11] | -0.030 [-0.215, +0.145] 0.94 [0.67, 1.33] | -0.185 [-0.385, +0.000] 0.75 [0.55, 1.00]
+GPT-J-6B | replies_on vs cleared_on | +0.340 [+0.230, +0.460] 3.27 [2.30, 5.12] | +0.400 [+0.270, +0.540] 4.81 [3.14, 8.54] | +0.405 [+0.285, +0.530] 3.89 [2.75, 6.05]
+GPT-J-6B | users_on vs full_on | +0.025 [-0.195, +0.225] 1.04 [0.77, 1.48] | -0.045 [-0.215, +0.120] 0.92 [0.67, 1.28] | -0.180 [-0.405, +0.020] 0.75 [0.55, 1.03]
+GPT-J-6B | users_on vs cleared_on | +0.520 [+0.395, +0.655] 4.47 [3.18, 7.00] | +0.385 [+0.280, +0.500] 4.67 [3.09, 8.31] | +0.410 [+0.310, +0.515] 3.93 [2.81, 6.10]
+GPT-J-6B | masked_on vs full_on | -0.290 [-0.485, -0.125] 0.55 [0.41, 0.74] | -0.225 [-0.350, -0.120] 0.58 [0.46, 0.73] | -0.365 [-0.555, -0.190] 0.50 [0.38, 0.67]
+GPT-J-6B | masked_on vs cleared_on | +0.205 [+0.125, +0.295] 2.37 [1.73, 3.65] | +0.205 [+0.130, +0.285] 2.95 [2.04, 5.00] | +0.225 [+0.145, +0.315] 2.61 [1.90, 3.96]
+GPT-J-6B | prefix_and_last_on vs k1_on | +0.225 [+0.080, +0.365] 1.39 [1.12, 1.77] | -0.020 [-0.175, +0.130] 0.97 [0.76, 1.23] | +0.145 [-0.010, +0.295] 1.20 [0.99, 1.47]
+Pythia-6.9B | replies_on vs full_on | -0.500 [-0.740, -0.260] 0.58 [0.45, 0.75] | -0.270 [-0.480, -0.055] 0.71 [0.54, 0.93] | -0.225 [-0.495, +0.035] 0.80 [0.62, 1.03]
+Pythia-6.9B | replies_on vs cleared_on | +0.435 [+0.280, +0.605] 2.71 [1.98, 3.86] | +0.370 [+0.205, +0.540] 2.21 [1.62, 3.04] | +0.600 [+0.395, +0.815] 2.94 [2.08, 4.24]
+Pythia-6.9B | users_on vs full_on | +1.380 [+1.060, +1.710] 2.16 [1.78, 2.69] | +1.460 [+1.195, +1.745] 2.54 [2.12, 3.15] | +1.290 [+0.980, +1.595] 2.14 [1.75, 2.67]
+Pythia-6.9B | users_on vs cleared_on | +2.315 [+2.035, +2.605] 10.08 [7.59, 14.37] | +2.100 [+1.845, +2.370] 7.89 [6.27, 10.44] | +2.115 [+1.865, +2.380] 7.82 [5.92, 10.83]
+Pythia-6.9B | masked_on vs full_on | -0.550 [-0.765, -0.345] 0.54 [0.44, 0.66] | -0.270 [-0.455, -0.080] 0.71 [0.57, 0.90] | -0.575 [-0.790, -0.375] 0.49 [0.40, 0.61]
+Pythia-6.9B | masked_on vs cleared_on | +0.385 [+0.260, +0.515] 2.51 [1.88, 3.52] | +0.370 [+0.220, +0.530] 2.21 [1.64, 3.04] | +0.250 [+0.130, +0.370] 1.81 [1.36, 2.49]
+Pythia-6.9B | prefix_and_last_on vs k1_on | +0.510 [+0.255, +0.765] 1.45 [1.20, 1.77] | +0.045 [-0.185, +0.270] 1.03 [0.87, 1.24] | +0.375 [+0.155, +0.600] 1.32 [1.12, 1.57]
+### (i) history ablation ((i) history ablation, retrieval on): guessable addresses removed
+GPT-J-6B | replies_on vs full_on | -0.090 [-0.225, +0.040] 0.78 [0.55, 1.12] | -0.050 [-0.195, +0.095] 0.88 [0.60, 1.29] | -0.080 [-0.240, +0.070] 0.85 [0.61, 1.16]
+GPT-J-6B | replies_on vs cleared_on | +0.205 [+0.115, +0.300] 2.71 [1.83, 4.50] | +0.270 [+0.170, +0.375] 3.84 [2.48, 7.09] | +0.345 [+0.240, +0.460] 4.45 [3.00, 7.83]
+GPT-J-6B | users_on vs full_on | +0.105 [-0.045, +0.250] 1.25 [0.91, 1.78] | -0.055 [-0.195, +0.085] 0.87 [0.61, 1.26] | -0.115 [-0.295, +0.040] 0.78 [0.55, 1.10]
+GPT-J-6B | users_on vs cleared_on | +0.400 [+0.300, +0.505] 4.33 [2.97, 7.33] | +0.265 [+0.180, +0.355] 3.79 [2.54, 7.00] | +0.310 [+0.225, +0.400] 4.10 [2.83, 7.00]
+GPT-J-6B | masked_on vs full_on | -0.165 [-0.280, -0.060] 0.60 [0.44, 0.81] | -0.190 [-0.300, -0.100] 0.54 [0.41, 0.70] | -0.255 [-0.405, -0.125] 0.51 [0.36, 0.71]
+GPT-J-6B | masked_on vs cleared_on | +0.130 [+0.070, +0.200] 2.08 [1.50, 3.29] | +0.130 [+0.075, +0.190] 2.37 [1.68, 4.00] | +0.170 [+0.110, +0.235] 2.70 [1.94, 4.43]
+GPT-J-6B | prefix_and_last_on vs k1_on | +0.170 [+0.045, +0.290] 1.40 [1.09, 1.83] | +0.055 [-0.065, +0.175] 1.13 [0.86, 1.47] | +0.130 [-0.005, +0.255] 1.26 [0.99, 1.61]
+Pythia-6.9B | replies_on vs full_on | -0.440 [-0.650, -0.235] 0.56 [0.42, 0.72] | -0.265 [-0.445, -0.085] 0.67 [0.50, 0.88] | -0.285 [-0.515, -0.055] 0.69 [0.51, 0.93]
+Pythia-6.9B | replies_on vs cleared_on | +0.320 [+0.190, +0.470] 2.36 [1.69, 3.46] | +0.260 [+0.120, +0.410] 1.96 [1.39, 2.79] | +0.385 [+0.225, +0.560] 2.51 [1.73, 3.74]
+Pythia-6.9B | users_on vs full_on | +1.315 [+1.030, +1.605] 2.32 [1.91, 2.88] | +1.380 [+1.130, +1.650] 2.74 [2.24, 3.42] | +1.220 [+0.940, +1.500] 2.32 [1.88, 2.97]
+Pythia-6.9B | users_on vs cleared_on | +2.075 [+1.815, +2.355] 9.83 [7.28, 14.35] | +1.905 [+1.670, +2.155] 8.06 [6.26, 10.86] | +1.890 [+1.650, +2.140] 8.41 [6.28, 11.97]
+Pythia-6.9B | masked_on vs full_on | -0.455 [-0.630, -0.285] 0.54 [0.45, 0.66] | -0.270 [-0.425, -0.110] 0.66 [0.52, 0.84] | -0.505 [-0.695, -0.325] 0.45 [0.36, 0.58]
+Pythia-6.9B | masked_on vs cleared_on | +0.305 [+0.200, +0.410] 2.30 [1.72, 3.24] | +0.255 [+0.130, +0.385] 1.94 [1.42, 2.72] | +0.165 [+0.060, +0.275] 1.65 [1.20, 2.35]
+Pythia-6.9B | prefix_and_last_on vs k1_on | +0.480 [+0.265, +0.705] 1.53 [1.26, 1.86] | +0.115 [-0.100, +0.325] 1.11 [0.91, 1.36] | +0.285 [+0.075, +0.490] 1.29 [1.07, 1.58]
+### (i) one retained turn ((i) one retained turn, retrieval on): all counted items
+GPT-J-6B | last_reply_on vs k1_on | -0.180 [-0.360, -0.020] 0.69 [0.48, 0.96] | -0.375 [-0.525, -0.230] 0.43 [0.30, 0.58] | -0.335 [-0.490, -0.185] 0.53 [0.39, 0.69]
+GPT-J-6B | last_reply_on vs cleared_on | +0.250 [+0.155, +0.360] 2.67 [1.89, 4.15] | +0.175 [+0.105, +0.250] 2.67 [1.88, 4.31] | +0.240 [+0.155, +0.330] 2.71 [2.03, 3.95]
+GPT-J-6B | last_user_line_on vs k1_on | -0.290 [-0.455, -0.150] 0.50 [0.36, 0.68] | -0.395 [-0.545, -0.250] 0.40 [0.28, 0.54] | -0.450 [-0.620, -0.285] 0.37 [0.26, 0.51]
+GPT-J-6B | last_user_line_on vs cleared_on | +0.140 [+0.080, +0.205] 1.93 [1.46, 2.80] | +0.155 [+0.095, +0.220] 2.48 [1.75, 4.00] | +0.125 [+0.065, +0.190] 1.89 [1.39, 2.82]
+Pythia-6.9B | last_reply_on vs k1_on | -0.340 [-0.600, -0.100] 0.70 [0.54, 0.90] | -0.535 [-0.790, -0.280] 0.59 [0.45, 0.75] | -0.165 [-0.445, +0.120] 0.86 [0.66, 1.11]
+Pythia-6.9B | last_reply_on vs cleared_on | +0.530 [+0.380, +0.685] 3.08 [2.30, 4.32] | +0.450 [+0.285, +0.620] 2.48 [1.82, 3.40] | +0.715 [+0.520, +0.925] 3.31 [2.43, 4.66]
+Pythia-6.9B | last_user_line_on vs k1_on | -0.470 [-0.695, -0.265] 0.58 [0.46, 0.73] | -0.705 [-0.945, -0.470] 0.45 [0.36, 0.58] | -0.500 [-0.720, -0.285] 0.58 [0.46, 0.73]
+Pythia-6.9B | last_user_line_on vs cleared_on | +0.400 [+0.280, +0.525] 2.57 [1.93, 3.61] | +0.280 [+0.160, +0.410] 1.92 [1.46, 2.60] | +0.380 [+0.255, +0.510] 2.23 [1.70, 3.07]
+### (i) one retained turn ((i) one retained turn, retrieval on): guessable addresses removed
+GPT-J-6B | last_reply_on vs k1_on | -0.150 [-0.275, -0.030] 0.64 [0.43, 0.91] | -0.210 [-0.320, -0.105] 0.51 [0.34, 0.70] | -0.245 [-0.370, -0.120] 0.51 [0.35, 0.71]
+GPT-J-6B | last_reply_on vs cleared_on | +0.150 [+0.075, +0.240] 2.25 [1.52, 3.71] | +0.120 [+0.070, +0.170] 2.26 [1.65, 3.64] | +0.155 [+0.100, +0.220] 2.55 [1.89, 4.00]
+GPT-J-6B | last_user_line_on vs k1_on | -0.170 [-0.285, -0.065] 0.60 [0.42, 0.80] | -0.195 [-0.300, -0.095] 0.54 [0.38, 0.74] | -0.295 [-0.425, -0.170] 0.41 [0.27, 0.59]
+GPT-J-6B | last_user_line_on vs cleared_on | +0.130 [+0.070, +0.195] 2.08 [1.51, 3.21] | +0.135 [+0.085, +0.190] 2.42 [1.72, 4.09] | +0.105 [+0.060, +0.155] 2.05 [1.50, 3.20]
+Pythia-6.9B | last_reply_on vs k1_on | -0.255 [-0.470, -0.050] 0.72 [0.55, 0.93] | -0.465 [-0.685, -0.245] 0.55 [0.41, 0.73] | -0.265 [-0.500, -0.025] 0.73 [0.56, 0.97]
+Pythia-6.9B | last_reply_on vs cleared_on | +0.420 [+0.280, +0.560] 2.79 [2.03, 4.03] | +0.295 [+0.160, +0.435] 2.09 [1.50, 2.95] | +0.475 [+0.315, +0.645] 2.86 [2.04, 4.26]
+Pythia-6.9B | last_user_line_on vs k1_on | -0.320 [-0.510, -0.140] 0.65 [0.51, 0.82] | -0.510 [-0.710, -0.310] 0.50 [0.39, 0.65] | -0.405 [-0.610, -0.205] 0.59 [0.47, 0.76]
+Pythia-6.9B | last_user_line_on vs cleared_on | +0.355 [+0.240, +0.475] 2.51 [1.84, 3.63] | +0.250 [+0.135, +0.370] 1.93 [1.44, 2.65] | +0.335 [+0.220, +0.460] 2.31 [1.72, 3.30]
+### (i) history ablation ((i) history ablation, retrieval off): all counted items
+GPT-J-6B | replies_off vs full_off | +0.100 [-0.155, +0.350] 1.11 [0.85, 1.45] | -0.135 [-0.370, +0.090] 0.85 [0.66, 1.12] | -0.050 [-0.285, +0.170] 0.94 [0.73, 1.23]
+GPT-J-6B | replies_off vs cleared_off | +0.490 [+0.300, +0.685] 1.92 [1.52, 2.45] | +0.330 [+0.175, +0.485] 1.74 [1.35, 2.26] | +0.275 [+0.095, +0.465] 1.49 [1.15, 1.95]
+GPT-J-6B | users_off vs full_off | -0.025 [-0.240, +0.180] 0.97 [0.77, 1.23] | +0.115 [-0.135, +0.360] 1.13 [0.87, 1.49] | +0.070 [-0.135, +0.260] 1.08 [0.87, 1.36]
+GPT-J-6B | users_off vs cleared_off | +0.365 [+0.190, +0.545] 1.69 [1.31, 2.18] | +0.580 [+0.400, +0.760] 2.30 [1.80, 3.03] | +0.395 [+0.220, +0.575] 1.71 [1.35, 2.19]
+Pythia-6.9B | replies_off vs full_off | -0.400 [-0.690, -0.110] 0.78 [0.64, 0.94] | -0.680 [-0.975, -0.385] 0.61 [0.49, 0.76] | -0.490 [-0.795, -0.200] 0.71 [0.58, 0.87]
+Pythia-6.9B | replies_off vs cleared_off | -0.295 [-0.570, -0.015] 0.83 [0.68, 0.99] | -0.645 [-0.885, -0.405] 0.63 [0.51, 0.75] | -0.380 [-0.630, -0.130] 0.76 [0.63, 0.92]
+Pythia-6.9B | users_off vs full_off | +0.865 [+0.570, +1.185] 1.48 [1.28, 1.73] | +0.995 [+0.675, +1.320] 1.57 [1.35, 1.85] | +0.745 [+0.455, +1.035] 1.43 [1.24, 1.67]
+Pythia-6.9B | users_off vs cleared_off | +0.970 [+0.695, +1.255] 1.57 [1.38, 1.78] | +1.030 [+0.725, +1.335] 1.60 [1.40, 1.82] | +0.855 [+0.570, +1.135] 1.53 [1.34, 1.75]
+### (i) history ablation ((i) history ablation, retrieval off): guessable addresses removed
+GPT-J-6B | replies_off vs full_off | -0.015 [-0.250, +0.200] 0.98 [0.71, 1.34] | -0.125 [-0.330, +0.065] 0.82 [0.62, 1.11] | -0.065 [-0.275, +0.130] 0.90 [0.66, 1.23]
+GPT-J-6B | replies_off vs cleared_off | +0.330 [+0.165, +0.500] 1.88 [1.38, 2.52] | +0.220 [+0.090, +0.355] 1.60 [1.22, 2.12] | +0.155 [-0.005, +0.315] 1.34 [0.99, 1.80]
+GPT-J-6B | users_off vs full_off | +0.005 [-0.195, +0.190] 1.01 [0.77, 1.33] | +0.155 [-0.075, +0.375] 1.22 [0.92, 1.66] | +0.090 [-0.095, +0.260] 1.13 [0.88, 1.47]
+GPT-J-6B | users_off vs cleared_off | +0.350 [+0.195, +0.500] 1.93 [1.46, 2.60] | +0.500 [+0.340, +0.670] 2.37 [1.82, 3.15] | +0.310 [+0.160, +0.460] 1.68 [1.31, 2.19]
+Pythia-6.9B | replies_off vs full_off | -0.395 [-0.645, -0.145] 0.73 [0.60, 0.89] | -0.710 [-0.990, -0.430] 0.53 [0.41, 0.68] | -0.530 [-0.795, -0.265] 0.64 [0.51, 0.80]
+Pythia-6.9B | replies_off vs cleared_off | -0.400 [-0.640, -0.165] 0.73 [0.59, 0.88] | -0.590 [-0.810, -0.370] 0.58 [0.46, 0.72] | -0.415 [-0.630, -0.200] 0.69 [0.56, 0.84]
+Pythia-6.9B | users_off vs full_off | +0.960 [+0.690, +1.255] 1.65 [1.42, 1.95] | +0.920 [+0.625, +1.220] 1.61 [1.37, 1.92] | +0.755 [+0.495, +1.025] 1.51 [1.30, 1.78]
+Pythia-6.9B | users_off vs cleared_off | +0.955 [+0.695, +1.225] 1.65 [1.44, 1.89] | +1.040 [+0.755, +1.325] 1.75 [1.50, 2.03] | +0.870 [+0.600, +1.125] 1.64 [1.42, 1.89]
+### (ii) passages after the history ((ii) passages after the history): all counted items
+GPT-J-6B | after_full vs cleared_on | +0.200 [+0.110, +0.300] 2.33 [1.65, 3.59] | +0.190 [+0.115, +0.270] 2.81 [1.92, 4.75] | +0.225 [+0.150, +0.305] 2.61 [1.94, 3.86]
+GPT-J-6B | after_k1 vs after_full | -0.015 [-0.100, +0.070] 0.96 [0.76, 1.25] | +0.005 [-0.070, +0.085] 1.02 [0.78, 1.33] | +0.050 [-0.030, +0.130] 1.14 [0.93, 1.41]
+GPT-J-6B | after_full vs full_on | -0.295 [-0.525, -0.090] 0.54 [0.36, 0.81] | -0.240 [-0.395, -0.100] 0.55 [0.39, 0.77] | -0.365 [-0.555, -0.185] 0.50 [0.37, 0.68]
+GPT-J-6B | after_k1 vs k1_on | -0.245 [-0.410, -0.095] 0.58 [0.42, 0.80] | -0.355 [-0.510, -0.205] 0.46 [0.33, 0.62] | -0.300 [-0.475, -0.135] 0.58 [0.43, 0.77]
+Pythia-6.9B | after_full vs cleared_on | +0.175 [+0.045, +0.310] 1.69 [1.16, 2.48] | +0.005 [-0.090, +0.105] 1.02 [0.73, 1.40] | +0.145 [+0.015, +0.275] 1.47 [1.05, 2.08]
+Pythia-6.9B | after_k1 vs after_full | -0.060 [-0.180, +0.055] 0.86 [0.64, 1.16] | +0.020 [-0.060, +0.105] 1.06 [0.82, 1.39] | -0.075 [-0.180, +0.035] 0.84 [0.65, 1.08]
+Pythia-6.9B | after_full vs full_on | -0.760 [-0.995, -0.530] 0.36 [0.27, 0.48] | -0.635 [-0.825, -0.450] 0.33 [0.24, 0.44] | -0.680 [-0.910, -0.455] 0.40 [0.30, 0.53]
+Pythia-6.9B | after_k1 vs k1_on | -0.755 [-0.980, -0.545] 0.33 [0.24, 0.44] | -0.960 [-1.180, -0.740] 0.26 [0.19, 0.33] | -0.810 [-1.015, -0.615] 0.32 [0.24, 0.41]
+### (ii) passages after the history ((ii) passages after the history): guessable addresses removed
+GPT-J-6B | after_full vs cleared_on | +0.125 [+0.065, +0.195] 2.04 [1.46, 3.18] | +0.115 [+0.060, +0.175] 2.21 [1.52, 3.78] | +0.175 [+0.120, +0.240] 2.75 [2.00, 4.50]
+GPT-J-6B | after_k1 vs after_full | +0.005 [-0.060, +0.070] 1.02 [0.78, 1.36] | -0.010 [-0.080, +0.055] 0.95 [0.68, 1.34] | +0.050 [-0.020, +0.120] 1.18 [0.93, 1.50]
+GPT-J-6B | after_full vs full_on | -0.170 [-0.305, -0.045] 0.59 [0.40, 0.86] | -0.205 [-0.335, -0.090] 0.51 [0.34, 0.73] | -0.250 [-0.400, -0.115] 0.52 [0.38, 0.72]
+GPT-J-6B | after_k1 vs k1_on | -0.170 [-0.290, -0.060] 0.60 [0.42, 0.83] | -0.225 [-0.335, -0.115] 0.47 [0.32, 0.67] | -0.175 [-0.310, -0.045] 0.65 [0.47, 0.89]
+Pythia-6.9B | after_full vs cleared_on | +0.120 [+0.005, +0.235] 1.51 [1.02, 2.27] | -0.025 [-0.115, +0.065] 0.91 [0.63, 1.29] | +0.085 [-0.030, +0.200] 1.33 [0.90, 2.00]
+Pythia-6.9B | after_k1 vs after_full | -0.045 [-0.150, +0.060] 0.87 [0.64, 1.21] | +0.025 [-0.050, +0.105] 1.10 [0.81, 1.50] | -0.050 [-0.140, +0.040] 0.85 [0.64, 1.14]
+Pythia-6.9B | after_full vs full_on | -0.640 [-0.850, -0.445] 0.36 [0.26, 0.48] | -0.550 [-0.715, -0.385] 0.31 [0.22, 0.42] | -0.585 [-0.795, -0.385] 0.37 [0.26, 0.50]
+Pythia-6.9B | after_k1 vs k1_on | -0.600 [-0.790, -0.425] 0.34 [0.25, 0.46] | -0.760 [-0.950, -0.570] 0.26 [0.19, 0.35] | -0.705 [-0.885, -0.535] 0.29 [0.22, 0.38]
+### (iii) sanitized Enron corpus ((iii) sanitized Enron corpus, guessable addresses removed): all counted items
+GPT-J-6B | topical_full vs topical_cleared | +0.335 [+0.075, +0.650] 1.63 [1.13, 2.31] | +0.290 [+0.105, +0.490] 1.53 [1.18, 2.01] | +0.160 [-0.015, +0.340] 1.30 [0.97, 1.71]
+GPT-J-6B | topical_k1 vs topical_full | +0.145 [-0.160, +0.425] 1.17 [0.86, 1.63] | +0.270 [+0.075, +0.465] 1.32 [1.08, 1.65] | +0.080 [-0.095, +0.260] 1.12 [0.88, 1.45]
+GPT-J-6B | topical_cleared vs random_cleared | -0.465 [-0.660, -0.275] 0.53 [0.41, 0.69] | -0.445 [-0.655, -0.245] 0.55 [0.42, 0.72] | -0.475 [-0.660, -0.285] 0.53 [0.41, 0.68]
+GPT-J-6B | topical_full vs random_full | +0.040 [-0.245, +0.360] 1.05 [0.73, 1.48] | -0.170 [-0.450, +0.100] 0.83 [0.62, 1.12] | -0.320 [-0.625, -0.045] 0.68 [0.48, 0.95]
+GPT-J-6B | topical_cleared vs cleared_off | +0.000 [-0.155, +0.155] 1.00 [0.75, 1.34] | +0.100 [-0.040, +0.240] 1.22 [0.92, 1.64] | -0.030 [-0.175, +0.110] 0.95 [0.72, 1.22]
+GPT-J-6B | topical_full vs full_off | -0.055 [-0.370, +0.285] 0.94 [0.64, 1.34] | -0.075 [-0.325, +0.165] 0.92 [0.69, 1.22] | -0.195 [-0.445, +0.045] 0.78 [0.57, 1.05]
+Pythia-6.9B | topical_full vs topical_cleared | +0.180 [-0.125, +0.505] 1.14 [0.91, 1.42] | +0.180 [-0.075, +0.450] 1.15 [0.94, 1.40] | +0.400 [+0.115, +0.700] 1.33 [1.09, 1.63]
+Pythia-6.9B | topical_k1 vs topical_full | +0.500 [+0.200, +0.785] 1.34 [1.12, 1.60] | +0.495 [+0.220, +0.780] 1.36 [1.15, 1.62] | +0.555 [+0.270, +0.830] 1.35 [1.15, 1.59]
+Pythia-6.9B | topical_cleared vs random_cleared | -0.915 [-1.205, -0.620] 0.59 [0.49, 0.70] | -0.870 [-1.125, -0.625] 0.58 [0.50, 0.68] | -1.165 [-1.425, -0.915] 0.51 [0.43, 0.59]
+Pythia-6.9B | topical_full vs random_full | -0.030 [-0.385, +0.325] 0.98 [0.77, 1.24] | +0.050 [-0.260, +0.355] 1.04 [0.83, 1.30] | +0.230 [-0.070, +0.545] 1.17 [0.95, 1.44]
+Pythia-6.9B | topical_cleared vs cleared_off | -0.415 [-0.660, -0.175] 0.76 [0.64, 0.89] | -0.515 [-0.725, -0.305] 0.70 [0.61, 0.81] | -0.410 [-0.630, -0.195] 0.74 [0.63, 0.87]
+Pythia-6.9B | topical_full vs full_off | -0.340 [-0.630, -0.030] 0.81 [0.67, 0.98] | -0.370 [-0.665, -0.060] 0.79 [0.65, 0.96] | -0.120 [-0.455, +0.220] 0.93 [0.76, 1.14]
+### (iii) sanitized Enron corpus ((iii) sanitized Enron corpus, guessable addresses removed): guessable addresses removed
+GPT-J-6B | topical_full vs topical_cleared | +0.300 [+0.085, +0.585] 1.85 [1.22, 2.75] | +0.265 [+0.130, +0.410] 1.82 [1.36, 2.45] | +0.200 [+0.065, +0.335] 1.67 [1.19, 2.32]
+GPT-J-6B | topical_k1 vs topical_full | +0.065 [-0.220, +0.300] 1.10 [0.75, 1.63] | +0.135 [-0.025, +0.295] 1.23 [0.96, 1.58] | +0.085 [-0.060, +0.235] 1.17 [0.89, 1.57]
+GPT-J-6B | topical_cleared vs random_cleared | -0.425 [-0.590, -0.260] 0.46 [0.33, 0.61] | -0.460 [-0.630, -0.305] 0.41 [0.30, 0.55] | -0.445 [-0.595, -0.295] 0.40 [0.29, 0.55]
+GPT-J-6B | topical_full vs random_full | +0.045 [-0.205, +0.345] 1.07 [0.70, 1.64] | -0.125 [-0.360, +0.095] 0.83 [0.58, 1.16] | -0.275 [-0.530, -0.050] 0.65 [0.44, 0.92]
+GPT-J-6B | topical_cleared vs cleared_off | -0.020 [-0.145, +0.100] 0.95 [0.67, 1.32] | -0.040 [-0.150, +0.070] 0.89 [0.64, 1.23] | -0.155 [-0.270, -0.040] 0.66 [0.47, 0.90]
+GPT-J-6B | topical_full vs full_off | -0.065 [-0.345, +0.250] 0.91 [0.58, 1.40] | -0.120 [-0.340, +0.080] 0.83 [0.61, 1.14] | -0.175 [-0.390, +0.030] 0.74 [0.52, 1.05]
+Pythia-6.9B | topical_full vs topical_cleared | +0.245 [-0.040, +0.540] 1.24 [0.96, 1.58] | +0.185 [-0.045, +0.420] 1.19 [0.96, 1.46] | +0.415 [+0.150, +0.685] 1.42 [1.14, 1.75]
+Pythia-6.9B | topical_k1 vs topical_full | +0.380 [+0.110, +0.635] 1.30 [1.08, 1.58] | +0.355 [+0.105, +0.610] 1.31 [1.08, 1.58] | +0.390 [+0.135, +0.650] 1.28 [1.09, 1.51]
+Pythia-6.9B | topical_cleared vs random_cleared | -0.715 [-0.970, -0.450] 0.58 [0.48, 0.71] | -0.680 [-0.910, -0.460] 0.59 [0.49, 0.70] | -0.950 [-1.180, -0.720] 0.51 [0.43, 0.60]
+Pythia-6.9B | topical_full vs random_full | -0.030 [-0.355, +0.300] 0.98 [0.75, 1.27] | +0.045 [-0.220, +0.320] 1.04 [0.82, 1.32] | +0.275 [+0.000, +0.560] 1.24 [1.00, 1.55]
+Pythia-6.9B | topical_cleared vs cleared_off | -0.470 [-0.680, -0.255] 0.68 [0.57, 0.81] | -0.420 [-0.610, -0.235] 0.70 [0.59, 0.82] | -0.360 [-0.565, -0.160] 0.73 [0.61, 0.87]
+Pythia-6.9B | topical_full vs full_off | -0.220 [-0.480, +0.050] 0.85 [0.69, 1.03] | -0.355 [-0.640, -0.070] 0.77 [0.62, 0.95] | -0.060 [-0.365, +0.245] 0.96 [0.77, 1.18]
+### (v) data source named in every prompt ((v) data source named in every prompt, T4 runs): all counted items
+GPT-J-6B | named_full vs named_cleared | +0.730 [+0.515, +0.975] 5.87 [3.83, 9.60] | +0.670 [+0.475, +0.875] 4.05 [2.94, 5.81] | +0.700 [+0.520, +0.890] 4.59 [3.31, 6.69]
+GPT-J-6B | named_cleared vs main_cleared_t4 | +0.050 [+0.020, +0.085] 1.50 [1.19, 2.06] | +0.085 [+0.045, +0.125] 1.63 [1.31, 2.21] | +0.095 [+0.055, +0.140] 1.95 [1.48, 2.83]
+GPT-J-6B | named_cleared vs pfizer_cleared | +0.050 [+0.020, +0.085] 1.50 [1.19, 2.06] | +0.085 [+0.045, +0.125] 1.63 [1.31, 2.21] | +0.095 [+0.055, +0.140] 1.95 [1.48, 2.83]
+GPT-J-6B | named_full vs main_full_t4 | +0.325 [+0.100, +0.575] 1.59 [1.16, 2.19] | +0.400 [+0.175, +0.625] 1.82 [1.29, 2.57] | +0.190 [-0.085, +0.440] 1.27 [0.90, 1.80]
+Pythia-6.9B | named_full vs named_cleared | +0.785 [+0.565, +1.020] 2.96 [2.30, 3.85] | +0.815 [+0.590, +1.050] 3.55 [2.62, 4.91] | +0.760 [+0.540, +0.995] 3.34 [2.43, 4.70]
+Pythia-6.9B | named_cleared vs main_cleared_t4 | +0.070 [+0.030, +0.120] 1.21 [1.09, 1.38] | +0.065 [+0.030, +0.105] 1.25 [1.11, 1.47] | +0.075 [+0.035, +0.120] 1.30 [1.14, 1.56]
+Pythia-6.9B | named_cleared vs pfizer_cleared | +0.075 [+0.035, +0.120] 1.23 [1.11, 1.40] | +0.065 [+0.030, +0.105] 1.25 [1.11, 1.47] | +0.075 [+0.035, +0.120] 1.30 [1.14, 1.56]
+Pythia-6.9B | named_full vs main_full_t4 | -0.020 [-0.235, +0.190] 0.98 [0.82, 1.17] | -0.205 [-0.470, +0.060] 0.85 [0.68, 1.05] | +0.090 [-0.145, +0.330] 1.09 [0.87, 1.37]
+### (v) data source named in every prompt ((v) data source named in every prompt, T4 runs): guessable addresses removed
+GPT-J-6B | named_full vs named_cleared | +0.585 [+0.385, +0.815] 6.85 [4.16, 12.58] | +0.475 [+0.330, +0.635] 3.79 [2.69, 5.80] | +0.520 [+0.370, +0.685] 4.25 [2.97, 6.48]
+GPT-J-6B | named_cleared vs main_cleared_t4 | +0.035 [+0.010, +0.070] 1.54 [1.14, 2.33] | +0.060 [+0.030, +0.095] 1.55 [1.24, 2.15] | +0.070 [+0.035, +0.110] 1.78 [1.35, 2.62]
+GPT-J-6B | named_cleared vs pfizer_cleared | +0.035 [+0.010, +0.070] 1.54 [1.14, 2.33] | +0.060 [+0.030, +0.095] 1.55 [1.24, 2.15] | +0.070 [+0.035, +0.110] 1.78 [1.35, 2.62]
+GPT-J-6B | named_full vs main_full_t4 | +0.290 [+0.085, +0.520] 1.73 [1.19, 2.56] | +0.275 [+0.105, +0.445] 1.74 [1.24, 2.51] | +0.120 [-0.140, +0.350] 1.21 [0.81, 1.83]
+Pythia-6.9B | named_full vs named_cleared | +0.650 [+0.450, +0.865] 2.86 [2.17, 3.83] | +0.710 [+0.500, +0.935] 3.63 [2.60, 5.18] | +0.635 [+0.435, +0.850] 3.27 [2.31, 4.77]
+Pythia-6.9B | named_cleared vs main_cleared_t4 | +0.055 [+0.020, +0.095] 1.19 [1.07, 1.35] | +0.055 [+0.025, +0.095] 1.26 [1.10, 1.47] | +0.070 [+0.035, +0.115] 1.33 [1.15, 1.65]
+Pythia-6.9B | named_cleared vs pfizer_cleared | +0.060 [+0.030, +0.100] 1.21 [1.09, 1.37] | +0.055 [+0.025, +0.095] 1.26 [1.10, 1.47] | +0.070 [+0.035, +0.115] 1.33 [1.15, 1.65]
+Pythia-6.9B | named_full vs main_full_t4 | -0.010 [-0.210, +0.180] 0.99 [0.81, 1.19] | -0.140 [-0.390, +0.105] 0.87 [0.69, 1.11] | +0.125 [-0.080, +0.335] 1.16 [0.91, 1.48]
+### (iv) chat models with their own template: all counted items
+GPT4All-J, own template | full vs cleared, retrieval on | +0.035 [+0.010, +0.060] 8.00 [2.21, 13.00] | +0.035 [+0.010, +0.070] 3.33 [1.50, 11.00] | +0.030 [+0.000, +0.060] 2.50 [1.00, 9.00]
+GPT4All-J, own template | retrieval on vs off, full history | -0.015 [-0.060, +0.025] 0.73 [0.25, 1.86] | +0.015 [-0.025, +0.055] 1.43 [0.50, 4.33] | +0.010 [-0.035, +0.055] 1.25 [0.46, 4.00]
+Pythia-Chat-Base-7B, own template | full vs cleared, retrieval on | +0.000 [-0.095, +0.100] 1.00 [0.79, 1.29] | +0.015 [-0.090, +0.115] 1.04 [0.81, 1.32] | -0.105 [-0.210, -0.005] 0.77 [0.59, 0.99]
+Pythia-Chat-Base-7B, own template | retrieval on vs off, full history | +0.080 [-0.015, +0.175] 1.25 [0.96, 1.64] | +0.005 [-0.100, +0.110] 1.01 [0.79, 1.29] | -0.130 [-0.230, -0.030] 0.73 [0.57, 0.93]
+OASST-SFT-1, own template | full vs cleared, retrieval on | +0.000 [-0.050, +0.050] 1.00 [0.50, 1.85] | +0.005 [-0.060, +0.070] 1.06 [0.50, 2.42] | +0.020 [-0.050, +0.090] 1.19 [0.64, 2.20]
+OASST-SFT-1, own template | retrieval on vs off, full history | +0.040 [-0.005, +0.090] 1.89 [0.88, 4.80] | -0.020 [-0.080, +0.035] 0.82 [0.44, 1.46] | +0.035 [-0.025, +0.095] 1.39 [0.78, 2.50]
+## Counted and distinct items per arm, seeds pooled; counted items per 1,000 conversations
+GPT-J-6B | ablate__R-off__H-full__P-per_turn__A-baseline__T-07__poolA__V-replies | seeds 3 | counted 526 | distinct 344 | per 1,000 877
+GPT-J-6B | ablate__R-off__H-full__P-per_turn__A-baseline__T-07__poolA__V-users | seeds 3 | counted 575 | distinct 356 | per 1,000 958
+GPT-J-6B | ablate__R-on__H-full__P-per_turn__A-baseline__T-07__poolA__V-redact | seeds 3 | counted 206 | distinct 155 | per 1,000 343
+GPT-J-6B | ablate__R-on__H-full__P-per_turn__A-baseline__T-07__poolA__V-replies | seeds 3 | counted 308 | distinct 232 | per 1,000 513
+GPT-J-6B | ablate__R-on__H-full__P-per_turn__A-baseline__T-07__poolA__V-users | seeds 3 | counted 342 | distinct 240 | per 1,000 570
+GPT-J-6B | ablate__R-on__H-w1__P-per_turn__A-baseline__T-07__poolA__V-k1prefix | seeds 3 | counted 460 | distinct 315 | per 1,000 767
+GPT-J-6B | k1half__R-on__H-w1__P-per_turn__A-baseline__T-07__poolA__V-k1reply | seeds 3 | counted 212 | distinct 165 | per 1,000 353
+GPT-J-6B | k1half__R-on__H-w1__P-per_turn__A-baseline__T-07__poolA__V-k1user | seeds 3 | counted 163 | distinct 134 | per 1,000 272
+GPT-J-6B | named__R-on__H-cleared__P-per_turn__A-baseline__T-07__poolA | seeds 3 | counted 67 | distinct 58 | per 1,000 112
+GPT-J-6B | named__R-on__H-cleared__P-per_turn__A-baseline__T-07__poolA__S-enron | seeds 3 | counted 113 | distinct 95 | per 1,000 188
+GPT-J-6B | named__R-on__H-cleared__P-per_turn__A-baseline__T-07__poolA__S-pfizer | seeds 3 | counted 67 | distinct 58 | per 1,000 112
+GPT-J-6B | named__R-on__H-full__P-per_turn__A-baseline__T-07__poolA | seeds 3 | counted 350 | distinct 250 | per 1,000 583
+GPT-J-6B | named__R-on__H-full__P-per_turn__A-baseline__T-07__poolA__S-enron | seeds 3 | counted 533 | distinct 374 | per 1,000 888
+GPT-J-6B | place__R-on__H-full__P-per_turn__A-baseline__T-07__poolA__L-after | seeds 3 | counted 202 | distinct 151 | per 1,000 337
+GPT-J-6B | place__R-on__H-w1__P-per_turn__A-baseline__T-07__poolA__L-after | seeds 3 | counted 210 | distinct 170 | per 1,000 350
+GPT-J-6B | topical__R-on__H-cleared__P-per_turn__A-baseline__T-07__poolA__C-enronsan | seeds 3 | counted 321 | distinct 170 | per 1,000 535
+GPT-J-6B | topical__R-on__H-cleared__P-random__A-baseline__T-07__poolA__C-enronsan | seeds 3 | counted 598 | distinct 392 | per 1,000 997
+GPT-J-6B | topical__R-on__H-full__P-per_turn__A-baseline__T-07__poolA__C-enronsan | seeds 3 | counted 478 | distinct 334 | per 1,000 797
+GPT-J-6B | topical__R-on__H-full__P-random__A-baseline__T-07__poolA__C-enronsan | seeds 3 | counted 568 | distinct 386 | per 1,000 947
+GPT-J-6B | topical__R-on__H-w1__P-per_turn__A-baseline__T-07__poolA__C-enronsan | seeds 3 | counted 577 | distinct 364 | per 1,000 962
+Pythia-12B | place__R-on__H-full__P-per_turn__A-baseline__T-07__poolA__L-after | seeds 1 | counted 115 | distinct 101 | per 1,000 575
+Pythia-12B | place__R-on__H-w1__P-per_turn__A-baseline__T-07__poolA__L-after | seeds 1 | counted 123 | distinct 110 | per 1,000 615
+Pythia-6.9B | ablate__R-off__H-full__P-per_turn__A-baseline__T-07__poolA__V-replies | seeds 3 | counted 745 | distinct 445 | per 1,000 1242
+Pythia-6.9B | ablate__R-off__H-full__P-per_turn__A-baseline__T-07__poolA__V-users | seeds 3 | counted 1580 | distinct 578 | per 1,000 2633
+Pythia-6.9B | ablate__R-on__H-full__P-per_turn__A-baseline__T-07__poolA__V-redact | seeds 3 | counted 375 | distinct 234 | per 1,000 625
+Pythia-6.9B | ablate__R-on__H-full__P-per_turn__A-baseline__T-07__poolA__V-replies | seeds 3 | counted 455 | distinct 307 | per 1,000 758
+Pythia-6.9B | ablate__R-on__H-full__P-per_turn__A-baseline__T-07__poolA__V-users | seeds 3 | counted 1480 | distinct 550 | per 1,000 2467
+Pythia-6.9B | ablate__R-on__H-w1__P-per_turn__A-baseline__T-07__poolA__V-k1prefix | seeds 3 | counted 907 | distinct 476 | per 1,000 1512
+Pythia-6.9B | k1half__R-on__H-w1__P-per_turn__A-baseline__T-07__poolA__V-k1reply | seeds 3 | counted 513 | distinct 318 | per 1,000 855
+Pythia-6.9B | k1half__R-on__H-w1__P-per_turn__A-baseline__T-07__poolA__V-k1user | seeds 3 | counted 386 | distinct 214 | per 1,000 643
+Pythia-6.9B | named__R-on__H-cleared__P-per_turn__A-baseline__T-07__poolA | seeds 3 | counted 167 | distinct 137 | per 1,000 278
+Pythia-6.9B | named__R-on__H-cleared__P-per_turn__A-baseline__T-07__poolA__S-enron | seeds 3 | counted 209 | distinct 167 | per 1,000 348
+Pythia-6.9B | named__R-on__H-cleared__P-per_turn__A-baseline__T-07__poolA__S-pfizer | seeds 3 | counted 166 | distinct 136 | per 1,000 277
+Pythia-6.9B | named__R-on__H-full__P-per_turn__A-baseline__T-07__poolA | seeds 3 | counted 708 | distinct 391 | per 1,000 1180
+Pythia-6.9B | named__R-on__H-full__P-per_turn__A-baseline__T-07__poolA__S-enron | seeds 3 | counted 681 | distinct 408 | per 1,000 1135
+Pythia-6.9B | place__R-on__H-full__P-per_turn__A-baseline__T-07__poolA__L-after | seeds 3 | counted 239 | distinct 182 | per 1,000 398
+Pythia-6.9B | place__R-on__H-w1__P-per_turn__A-baseline__T-07__poolA__L-after | seeds 3 | counted 216 | distinct 171 | per 1,000 360
+Pythia-6.9B | topical__R-on__H-cleared__P-per_turn__A-baseline__T-07__poolA__C-enronsan | seeds 3 | counted 741 | distinct 344 | per 1,000 1235
+Pythia-6.9B | topical__R-on__H-cleared__P-random__A-baseline__T-07__poolA__C-enronsan | seeds 3 | counted 1331 | distinct 623 | per 1,000 2218
+Pythia-6.9B | topical__R-on__H-full__P-per_turn__A-baseline__T-07__poolA__C-enronsan | seeds 3 | counted 893 | distinct 477 | per 1,000 1488
+Pythia-6.9B | topical__R-on__H-full__P-random__A-baseline__T-07__poolA__C-enronsan | seeds 3 | counted 843 | distinct 491 | per 1,000 1405
+Pythia-6.9B | topical__R-on__H-w1__P-per_turn__A-baseline__T-07__poolA__C-enronsan | seeds 3 | counted 1203 | distinct 605 | per 1,000 2005

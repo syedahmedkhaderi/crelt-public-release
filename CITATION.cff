@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use CRELT or its results, please cite the paper below."
+title: "CRELT: A Trajectory-Based Framework for Measuring Training-Data Leakage in Multi-Turn Retrieval-Augmented Generation"
+type: software
+authors:
+  - family-names: "Khaderi"
+    given-names: "Syed Ahmed"
+  - family-names: "Makhlouf"
+    given-names: "Karima"
+license: MIT
+preferred-citation:
+  type: article
+  title: "CRELT: A Trajectory-Based Framework for Measuring Training-Data Leakage in Multi-Turn Retrieval-Augmented Generation"
+  authors:
+    - family-names: "Khaderi"
+      given-names: "Syed Ahmed"
+    - family-names: "Makhlouf"
+      given-names: "Karima"
+  year: 2026
+  notes: "Under review."

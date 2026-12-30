@@ -1,0 +1,13 @@
+{
+  "committed_utc": "2026-09-17T22:30:00+00:00",
+  "committed_by": "the authors; confirmed by a second author",
+  "confirmation_status": "confirmed",
+  "confirmation_note": "Rule text dated 2026-09-17T22:30Z, before any arm of the reported study ran, and unchanged since. The second author's confirmation was recorded at 2026-09-21T19:16:31+00:00; by the manifests the study had then been running since 16:02Z, and 11 of its 72 window runs had started and 9 had finished, one of them with retrieval. No window arm of the reported study had been analysed. Two sweeps of the history window with an earlier version of the pipeline, whose count also included items already in the input, had been read before the rule was written.",
+  "family": "Experiment C window vs K=10, five comparisons per model",
+  "test": "one-sided Wilcoxon signed-rank, alternative=less, Holm-corrected within model",
+  "step_if": "for at least 2 of 3 base seeds, no window with K>=2 reaches p<0.05",
+  "graded_if": "for at least 2 of 3 base seeds, every window K=1..5 reaches p<0.05 AND point reductions decline monotonically in K",
+  "otherwise": "report as unresolved across seeds; state the seed split explicitly and make no shape claim",
+  "note": "The 'otherwise' branch is a legitimate outcome and must be reported as such, not resolved by adding seeds after the fact.",
+  "confirmation_recorded_utc": "2026-09-21T19:16:31+00:00"
+}

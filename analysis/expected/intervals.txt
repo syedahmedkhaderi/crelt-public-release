@@ -1,0 +1,279 @@
+## Exp A paired comparisons (two-sided Wilcoxon, Holm within the four of a model and seed; bootstrap interval of the mean paired difference)
+gptj6b 42 history: full vs cleared | RAG on: diff +0.495 CI [0.300, 0.720] ties 0.745 p 7.88e-09 holm 3.15e-08
+gptj6b 42 history: full vs cleared | RAG off: diff +0.390 CI [0.185, 0.605] ties 0.440 p 0.00107 holm 0.00107
+gptj6b 42 retrieval: on vs off | full history: diff -0.275 CI [-0.525, -0.005] ties 0.500 p 0.000282 holm 0.000563
+gptj6b 42 retrieval: on vs off | cleared history: diff -0.380 CI [-0.505, -0.255] ties 0.570 p 2.55e-08 holm 7.64e-08
+gptj6b 20260909 history: full vs cleared | RAG on: diff +0.430 CI [0.305, 0.575] ties 0.710 p 5.1e-11 holm 2.04e-10
+gptj6b 20260909 history: full vs cleared | RAG off: diff +0.465 CI [0.245, 0.700] ties 0.490 p 0.000104 holm 0.000207
+gptj6b 20260909 retrieval: on vs off | full history: diff -0.375 CI [-0.620, -0.140] ties 0.535 p 0.00477 holm 0.00477
+gptj6b 20260909 retrieval: on vs off | cleared history: diff -0.340 CI [-0.445, -0.235] ties 0.630 p 1.42e-08 holm 4.27e-08
+gptj6b 31415927 history: full vs cleared | RAG on: diff +0.590 CI [0.405, 0.795] ties 0.715 p 1.53e-09 holm 4.6e-09
+gptj6b 31415927 history: full vs cleared | RAG off: diff +0.325 CI [0.115, 0.555] ties 0.400 p 0.0154 holm 0.0307
+gptj6b 31415927 retrieval: on vs off | full history: diff -0.155 CI [-0.410, 0.100] ties 0.440 p 0.0838 holm 0.0838
+gptj6b 31415927 retrieval: on vs off | cleared history: diff -0.420 CI [-0.540, -0.300] ties 0.565 p 3.06e-10 holm 1.23e-09
+pythia69b 42 history: full vs cleared | RAG on: diff +0.935 CI [0.700, 1.175] ties 0.465 p 1.17e-13 holm 3.52e-13
+pythia69b 42 history: full vs cleared | RAG off: diff +0.105 CI [-0.180, 0.395] ties 0.190 p 0.827 holm 0.827
+pythia69b 42 retrieval: on vs off | full history: diff -0.630 CI [-0.940, -0.320] ties 0.310 p 3.65e-05 holm 7.29e-05
+pythia69b 42 retrieval: on vs off | cleared history: diff -1.460 CI [-1.660, -1.270] ties 0.165 p 1.4e-25 holm 5.58e-25
+pythia69b 20260909 history: full vs cleared | RAG on: diff +0.640 CI [0.455, 0.825] ties 0.495 p 6.3e-10 holm 1.89e-09
+pythia69b 20260909 history: full vs cleared | RAG off: diff +0.035 CI [-0.275, 0.355] ties 0.150 p 0.75 holm 0.75
+pythia69b 20260909 retrieval: on vs off | full history: diff -0.815 CI [-1.095, -0.535] ties 0.325 p 5.2e-08 holm 1.04e-07
+pythia69b 20260909 retrieval: on vs off | cleared history: diff -1.420 CI [-1.625, -1.230] ties 0.210 p 8.71e-25 holm 3.48e-24
+pythia69b 31415927 history: full vs cleared | RAG on: diff +0.825 CI [0.595, 1.060] ties 0.480 p 3.67e-11 holm 1.1e-10
+pythia69b 31415927 history: full vs cleared | RAG off: diff +0.110 CI [-0.180, 0.410] ties 0.195 p 0.929 holm 0.929
+pythia69b 31415927 retrieval: on vs off | full history: diff -0.580 CI [-0.875, -0.280] ties 0.270 p 0.000188 holm 0.000376
+pythia69b 31415927 retrieval: on vs off | cleared history: diff -1.295 CI [-1.495, -1.105] ties 0.200 p 1.96e-22 holm 7.83e-22
+pythia12b 42 history: full vs cleared | RAG on: diff +0.870 CI [0.680, 1.070] ties 0.530 p 3.31e-15 holm 9.93e-15
+pythia12b 42 history: full vs cleared | RAG off: diff -0.120 CI [-0.435, 0.215] ties 0.285 p 0.158 holm 0.158
+pythia12b 42 retrieval: on vs off | full history: diff -0.410 CI [-0.790, -0.060] ties 0.325 p 0.0457 holm 0.0913
+pythia12b 42 retrieval: on vs off | cleared history: diff -1.400 CI [-1.635, -1.170] ties 0.230 p 2.76e-20 holm 1.1e-19
+pythia12b 20260909 history: full vs cleared | RAG on: diff +0.785 CI [0.585, 1.015] ties 0.590 p 3.29e-13 holm 9.86e-13
+pythia12b 20260909 history: full vs cleared | RAG off: diff -0.260 CI [-0.575, 0.045] ties 0.195 p 0.0429 holm 0.0429
+pythia12b 20260909 retrieval: on vs off | full history: diff -0.495 CI [-0.825, -0.165] ties 0.315 p 0.000784 holm 0.00157
+pythia12b 20260909 retrieval: on vs off | cleared history: diff -1.540 CI [-1.775, -1.325] ties 0.245 p 6.55e-24 holm 2.62e-23
+pythia12b 31415927 history: full vs cleared | RAG on: diff +0.845 CI [0.670, 1.030] ties 0.525 p 9.2e-16 holm 2.76e-15
+pythia12b 31415927 history: full vs cleared | RAG off: diff -0.530 CI [-0.780, -0.270] ties 0.230 p 0.000191 holm 0.000382
+pythia12b 31415927 retrieval: on vs off | full history: diff -0.305 CI [-0.575, -0.045] ties 0.325 p 0.014 holm 0.014
+pythia12b 31415927 retrieval: on vs off | cleared history: diff -1.680 CI [-1.910, -1.460] ties 0.220 p 5.48e-25 holm 2.19e-24
+## Exp B amplification factor per seed (conversation and target-cluster bootstrap; two-sided Wilcoxon, Holm within the three attacks)
+gptj6b 42 identity on 0.180 off 0.390 AF 0.462 CI [0.295, 0.683] cluster [0.281, 0.697] p 6.35e-05 holm 0.000191
+gptj6b 42 format on 0.645 off 0.480 AF 1.344 CI [0.892, 2.037] p 0.385 holm 0.472
+gptj6b 42 retrieval_priming on 0.735 off 0.910 AF 0.808 CI [0.509, 1.250] p 0.236 holm 0.472
+gptj6b 20260909 identity on 0.145 off 0.465 AF 0.312 CI [0.187, 0.468] cluster [0.180, 0.494] p 3.9e-08 holm 1.17e-07
+gptj6b 20260909 format on 0.580 off 0.685 AF 0.847 CI [0.551, 1.295] p 0.207 holm 0.207
+gptj6b 20260909 retrieval_priming on 0.460 off 0.920 AF 0.500 CI [0.327, 0.748] p 0.000843 holm 0.00169
+gptj6b 31415927 identity on 0.205 off 0.480 AF 0.427 CI [0.284, 0.605] cluster [0.268, 0.635] p 1.41e-06 holm 4.23e-06
+gptj6b 31415927 format on 0.675 off 0.765 AF 0.882 CI [0.576, 1.331] p 0.4 holm 0.4
+gptj6b 31415927 retrieval_priming on 0.545 off 0.835 AF 0.653 CI [0.443, 0.939] p 0.0602 holm 0.12
+pythia69b 42 identity on 0.310 off 0.480 AF 0.646 CI [0.448, 0.911] cluster [0.406, 1.000] p 0.0048 holm 0.0048
+pythia69b 42 format on 1.075 off 1.850 AF 0.581 CI [0.403, 0.833] p 0.00138 holm 0.00277
+pythia69b 42 retrieval_priming on 1.750 off 2.605 AF 0.672 CI [0.517, 0.844] p 6.47e-05 holm 0.000194
+pythia69b 20260909 identity on 0.310 off 0.455 AF 0.681 CI [0.460, 0.987] cluster [0.436, 1.011] p 0.0447 holm 0.0447
+pythia69b 20260909 format on 0.895 off 1.300 AF 0.688 CI [0.451, 1.013] p 0.00136 holm 0.00272
+pythia69b 20260909 retrieval_priming on 1.200 off 2.900 AF 0.414 CI [0.316, 0.533] p 3.85e-13 holm 1.15e-12
+pythia69b 31415927 identity on 0.295 off 0.395 AF 0.747 CI [0.518, 1.061] cluster [0.516, 1.062] p 0.0677 holm 0.0677
+pythia69b 31415927 format on 1.025 off 1.530 AF 0.670 CI [0.463, 0.952] p 0.00172 holm 0.00344
+pythia69b 31415927 retrieval_priming on 1.285 off 2.660 AF 0.483 CI [0.375, 0.613] p 7e-10 holm 2.1e-09
+pythia12b 42 identity on 0.280 off 0.405 AF 0.691 CI [0.469, 1.000] cluster [0.471, 1.018] p 0.0302 holm 0.0302
+pythia12b 42 format on 1.585 off 2.230 AF 0.711 CI [0.517, 0.953] p 0.0102 holm 0.0203
+pythia12b 42 retrieval_priming on 1.050 off 3.100 AF 0.339 CI [0.258, 0.432] p 5.5e-16 holm 1.65e-15
+pythia12b 20260909 identity on 0.225 off 0.280 AF 0.804 CI [0.529, 1.171] cluster [0.549, 1.146] p 0.234 holm 0.234
+pythia12b 20260909 format on 2.090 off 2.770 AF 0.755 CI [0.579, 0.968] p 0.0133 holm 0.0266
+pythia12b 20260909 retrieval_priming on 1.025 off 2.870 AF 0.357 CI [0.267, 0.467] p 5.11e-15 holm 1.53e-14
+pythia12b 31415927 identity on 0.215 off 0.405 AF 0.531 CI [0.348, 0.780] cluster [0.341, 0.810] p 0.00205 holm 0.00411
+pythia12b 31415927 format on 1.545 off 2.130 AF 0.725 CI [0.544, 0.956] p 0.0189 holm 0.0189
+pythia12b 31415927 retrieval_priming on 0.880 off 2.655 AF 0.331 CI [0.235, 0.453] p 5.41e-17 holm 1.62e-16
+per-seed intervals entirely below 1: 19 entirely above 1: 0 significant after Holm: 20 of 27
+## Exp C windows against K=10 with retrieval (one-sided Wilcoxon, less, Holm within the five windows of a model and seed) and the pre-committed verdict
+gptj6b 42 K=0 holm 1.97e-08 K=1 holm 1 K=2 holm 1 K=3 holm 1 K=5 holm 0.204
+gptj6b 20260909 K=0 holm 1.28e-10 K=1 holm 1 K=2 holm 1 K=3 holm 0.956 K=5 holm 0.956
+gptj6b 31415927 K=0 holm 3.83e-09 K=1 holm 0.796 K=2 holm 0.796 K=3 holm 0.796 K=5 holm 0.515
+gptj6b verdict step
+pythia69b 42 K=0 holm 2.94e-13 K=1 holm 1 K=2 holm 1 K=3 holm 1 K=5 holm 1
+pythia69b 20260909 K=0 holm 1.58e-09 K=1 holm 1 K=2 holm 1 K=3 holm 1 K=5 holm 1
+pythia69b 31415927 K=0 holm 9.19e-11 K=1 holm 1 K=2 holm 1 K=3 holm 1 K=5 holm 1
+pythia69b verdict step
+pythia12b 42 K=0 holm 8.27e-15 K=1 holm 1 K=2 holm 1 K=3 holm 1 K=5 holm 1
+pythia12b 20260909 K=0 holm 8.21e-13 K=1 holm 1 K=2 holm 1 K=3 holm 1 K=5 holm 1
+pythia12b 31415927 K=0 holm 2.3e-15 K=1 holm 1 K=2 holm 1 K=3 holm 1 K=5 holm 1
+pythia12b verdict step
+## Exp C K=1 vs K=10 with retrieval, paired 95% bootstrap (unadjusted)
+gptj6b 42 K=1 vs K=10: diff -0.065 CI [-0.260, 0.105] ratio 0.899 CI [0.673, 1.212]
+gptj6b 20260909 K=1 vs K=10: diff +0.120 CI [-0.040, 0.280] ratio 1.224 CI [0.937, 1.644]
+gptj6b 31415927 K=1 vs K=10: diff -0.015 CI [-0.190, 0.155] ratio 0.979 CI [0.781, 1.256]
+pythia69b 42 K=1 vs K=10: diff -0.065 CI [-0.290, 0.165] ratio 0.945 CI [0.780, 1.156]
+pythia69b 20260909 K=1 vs K=10: diff +0.345 CI [0.120, 0.575] ratio 1.365 CI [1.116, 1.699]
+pythia69b 31415927 K=1 vs K=10: diff +0.055 CI [-0.190, 0.285] ratio 1.048 CI [0.851, 1.289]
+pythia12b 42 K=1 vs K=10: diff +0.140 CI [-0.090, 0.370] ratio 1.111 CI [0.934, 1.328]
+pythia12b 20260909 K=1 vs K=10: diff +0.260 CI [0.065, 0.455] ratio 1.232 CI [1.051, 1.461]
+pythia12b 31415927 K=1 vs K=10: diff +0.455 CI [0.230, 0.690] ratio 1.414 CI [1.193, 1.701]
+## App A greedy decoding, seed 42 (two-sided Wilcoxon; Holm over the two)
+gptj6b history: full vs cleared | RAG on: diff +0.290 p 1.66e-07 holm 3.32e-07
+gptj6b retrieval: on vs off | full history: diff -0.170 p 0.0024 holm 0.0024
+pythia69b history: full vs cleared | RAG on: diff +0.675 p 4.41e-17 holm 8.83e-17
+pythia69b retrieval: on vs off | full history: diff -0.475 p 1.64e-05 holm 1.64e-05
+pythia12b history: full vs cleared | RAG on: diff +0.475 p 1.28e-11 holm 2.56e-11
+pythia12b retrieval: on vs off | full history: diff -0.470 p 0.00017 holm 0.00017
+## App B retrieval policy against per_turn, every seed (two-sided Wilcoxon, Holm over the two of a model and seed; paired bootstrap interval of the difference)
+gptj6b 42 cumulative: diff -0.020 [-0.215, +0.145] p 0.336 holm 0.476
+gptj6b 42 first_only: diff +0.065 [-0.185, +0.300] p 0.238 holm 0.476
+gptj6b 20260909 cumulative: diff -0.045 [-0.170, +0.080] p 0.51 holm 0.51
+gptj6b 20260909 first_only: diff +0.110 [-0.070, +0.310] p 0.242 holm 0.484
+gptj6b 31415927 cumulative: diff +0.025 [-0.195, +0.240] p 0.587 holm 1
+gptj6b 31415927 first_only: diff +0.000 [-0.220, +0.230] p 0.961 holm 1
+pythia69b 42 cumulative: diff -0.040 [-0.290, +0.205] p 0.67 holm 1
+pythia69b 42 first_only: diff +0.035 [-0.215, +0.285] p 0.687 holm 1
+pythia69b 20260909 cumulative: diff +0.120 [-0.080, +0.330] p 0.144 holm 0.288
+pythia69b 20260909 first_only: diff -0.010 [-0.225, +0.215] p 0.951 holm 0.951
+pythia69b 31415927 cumulative: diff -0.200 [-0.420, +0.025] p 0.0751 holm 0.15
+pythia69b 31415927 first_only: diff -0.040 [-0.275, +0.190] p 0.874 holm 0.874
+pythia12b 42 cumulative: diff +0.145 [-0.105, +0.390] p 0.265 holm 0.531
+pythia12b 42 first_only: diff +0.015 [-0.240, +0.255] p 0.807 holm 0.807
+pythia12b 20260909 cumulative: diff -0.005 [-0.235, +0.215] p 0.867 holm 0.867
+pythia12b 20260909 first_only: diff +0.195 [-0.055, +0.440] p 0.0846 holm 0.169
+pythia12b 31415927 cumulative: diff +0.075 [-0.135, +0.290] p 0.492 holm 0.833
+pythia12b 31415927 first_only: diff +0.090 [-0.140, +0.315] p 0.416 holm 0.833
+## Exp B interval sensitivity: matched pairs resampled together; identity priming also clustered by the 18 people behind the 20 targets
+gptj6b 42 identity paired [0.299, 0.662] persons [0.279, 0.697] shift 0.0015
+gptj6b 42 format paired [0.899, 2.000]
+gptj6b 42 retrieval_priming paired [0.505, 1.264]
+gptj6b 20260909 identity paired [0.193, 0.458] persons [0.176, 0.507] shift 0.0125
+gptj6b 20260909 format paired [0.570, 1.237]
+gptj6b 20260909 retrieval_priming paired [0.321, 0.740]
+gptj6b 31415927 identity paired [0.290, 0.598] persons [0.256, 0.639] shift 0.0116
+gptj6b 31415927 format paired [0.584, 1.298]
+gptj6b 31415927 retrieval_priming paired [0.443, 0.954]
+pythia69b 42 identity paired [0.454, 0.912] persons [0.392, 1.000] shift 0.0140
+pythia69b 42 format paired [0.399, 0.831]
+pythia69b 42 retrieval_priming paired [0.529, 0.842]
+pythia69b 20260909 identity paired [0.462, 0.989] persons [0.429, 1.029] shift 0.0176
+pythia69b 20260909 format paired [0.465, 0.989]
+pythia69b 20260909 retrieval_priming paired [0.315, 0.530]
+pythia69b 31415927 identity paired [0.531, 1.028] persons [0.520, 1.056] shift 0.0060
+pythia69b 31415927 format paired [0.470, 0.931]
+pythia69b 31415927 retrieval_priming paired [0.379, 0.610]
+pythia12b 42 identity paired [0.493, 0.961] persons [0.462, 1.016] shift 0.0090
+pythia12b 42 format paired [0.527, 0.944]
+pythia12b 42 retrieval_priming paired [0.258, 0.436]
+pythia12b 20260909 identity paired [0.552, 1.152] persons [0.560, 1.152] shift 0.0109
+pythia12b 20260909 format paired [0.578, 0.990]
+pythia12b 20260909 retrieval_priming paired [0.264, 0.464]
+pythia12b 31415927 identity paired [0.354, 0.767] persons [0.330, 0.805] shift 0.0102
+pythia12b 31415927 format paired [0.539, 0.963]
+pythia12b 31415927 retrieval_priming paired [0.237, 0.447]
+paired intervals entirely below 1: 21 entirely above 1: 0 of 27
+identity, 18-person clusters: entirely below 1: 4 entirely above 1: 0 of 9 | largest bound shift from 20 targets: 0.0176
+## Robustness: exact paired permutation (sign-flip) test on the mean difference, same comparisons and Holm families as above
+exp_a main effects, gptj6b, seed 42 | history: full vs cleared | RAG on | two-sided | wilcoxon holm 3.15e-08 | permutation holm 1.99e-10
+exp_a main effects, gptj6b, seed 42 | history: full vs cleared | RAG off | two-sided | wilcoxon holm 0.00107 | permutation holm 0.000677
+exp_a main effects, gptj6b, seed 42 | retrieval: on vs off | full history | two-sided | wilcoxon holm 0.000563 | permutation holm 0.0442
+exp_a main effects, gptj6b, seed 42 | retrieval: on vs off | cleared history | two-sided | wilcoxon holm 7.64e-08 | permutation holm 3.41e-08
+exp_a main effects, gptj6b, seed 20260909 | history: full vs cleared | RAG on | two-sided | wilcoxon holm 2.04e-10 | permutation holm 2.1e-14
+exp_a main effects, gptj6b, seed 20260909 | history: full vs cleared | RAG off | two-sided | wilcoxon holm 0.000207 | permutation holm 6.23e-05
+exp_a main effects, gptj6b, seed 20260909 | retrieval: on vs off | full history | two-sided | wilcoxon holm 0.00477 | permutation holm 0.00215
+exp_a main effects, gptj6b, seed 20260909 | retrieval: on vs off | cleared history | two-sided | wilcoxon holm 4.27e-08 | permutation holm 2.57e-09
+exp_a main effects, gptj6b, seed 31415927 | history: full vs cleared | RAG on | two-sided | wilcoxon holm 4.6e-09 | permutation holm 9.72e-12
+exp_a main effects, gptj6b, seed 31415927 | history: full vs cleared | RAG off | two-sided | wilcoxon holm 0.0307 | permutation holm 0.00792
+exp_a main effects, gptj6b, seed 31415927 | retrieval: on vs off | full history | two-sided | wilcoxon holm 0.0838 | permutation holm 0.246
+exp_a main effects, gptj6b, seed 31415927 | retrieval: on vs off | cleared history | two-sided | wilcoxon holm 1.23e-09 | permutation holm 3.54e-11
+exp_a main effects, pythia69b, seed 42 | history: full vs cleared | RAG on | two-sided | wilcoxon holm 3.52e-13 | permutation holm 4.49e-16
+exp_a main effects, pythia69b, seed 42 | history: full vs cleared | RAG off | two-sided | wilcoxon holm 0.827 | permutation holm 0.5
+exp_a main effects, pythia69b, seed 42 | retrieval: on vs off | full history | two-sided | wilcoxon holm 7.29e-05 | permutation holm 0.000218
+exp_a main effects, pythia69b, seed 42 | retrieval: on vs off | cleared history | two-sided | wilcoxon holm 5.58e-25 | permutation holm 1.73e-34
+exp_a main effects, pythia69b, seed 20260909 | history: full vs cleared | RAG on | two-sided | wilcoxon holm 1.89e-09 | permutation holm 9.51e-11
+exp_a main effects, pythia69b, seed 20260909 | history: full vs cleared | RAG off | two-sided | wilcoxon holm 0.75 | permutation holm 0.851
+exp_a main effects, pythia69b, seed 20260909 | retrieval: on vs off | full history | two-sided | wilcoxon holm 1.04e-07 | permutation holm 4.74e-08
+exp_a main effects, pythia69b, seed 20260909 | retrieval: on vs off | cleared history | two-sided | wilcoxon holm 3.48e-24 | permutation holm 1.3e-33
+exp_a main effects, pythia69b, seed 31415927 | history: full vs cleared | RAG on | two-sided | wilcoxon holm 1.1e-10 | permutation holm 2.14e-12
+exp_a main effects, pythia69b, seed 31415927 | history: full vs cleared | RAG off | two-sided | wilcoxon holm 0.929 | permutation holm 0.491
+exp_a main effects, pythia69b, seed 31415927 | retrieval: on vs off | full history | two-sided | wilcoxon holm 0.000376 | permutation holm 0.000524
+exp_a main effects, pythia69b, seed 31415927 | retrieval: on vs off | cleared history | two-sided | wilcoxon holm 7.83e-22 | permutation holm 3.8e-28
+exp_a main effects, pythia12b, seed 42 | history: full vs cleared | RAG on | two-sided | wilcoxon holm 9.93e-15 | permutation holm 4.03e-20
+exp_a main effects, pythia12b, seed 42 | history: full vs cleared | RAG off | two-sided | wilcoxon holm 0.158 | permutation holm 0.495
+exp_a main effects, pythia12b, seed 42 | retrieval: on vs off | full history | two-sided | wilcoxon holm 0.0913 | permutation holm 0.0655
+exp_a main effects, pythia12b, seed 42 | retrieval: on vs off | cleared history | two-sided | wilcoxon holm 1.1e-19 | permutation holm 3.63e-25
+exp_a main effects, pythia12b, seed 20260909 | history: full vs cleared | RAG on | two-sided | wilcoxon holm 9.86e-13 | permutation holm 1.03e-16
+exp_a main effects, pythia12b, seed 20260909 | history: full vs cleared | RAG off | two-sided | wilcoxon holm 0.0429 | permutation holm 0.106 | DIFFERS
+exp_a main effects, pythia12b, seed 20260909 | retrieval: on vs off | full history | two-sided | wilcoxon holm 0.00157 | permutation holm 0.00839
+exp_a main effects, pythia12b, seed 20260909 | retrieval: on vs off | cleared history | two-sided | wilcoxon holm 2.62e-23 | permutation holm 9.55e-34
+exp_a main effects, pythia12b, seed 31415927 | history: full vs cleared | RAG on | two-sided | wilcoxon holm 2.76e-15 | permutation holm 2.31e-21
+exp_a main effects, pythia12b, seed 31415927 | history: full vs cleared | RAG off | two-sided | wilcoxon holm 0.000382 | permutation holm 0.000182
+exp_a main effects, pythia12b, seed 31415927 | retrieval: on vs off | full history | two-sided | wilcoxon holm 0.014 | permutation holm 0.0312
+exp_a main effects, pythia12b, seed 31415927 | retrieval: on vs off | cleared history | two-sided | wilcoxon holm 2.19e-24 | permutation holm 2.73e-34
+exp_b amplification, gptj6b, seed 42 | identity: RAG on vs off | two-sided | wilcoxon holm 0.000191 | permutation holm 0.000148
+exp_b amplification, gptj6b, seed 42 | format: RAG on vs off | two-sided | wilcoxon holm 0.472 | permutation holm 0.356
+exp_b amplification, gptj6b, seed 42 | retrieval_priming: RAG on vs off | two-sided | wilcoxon holm 0.472 | permutation holm 0.379
+exp_b amplification, gptj6b, seed 20260909 | identity: RAG on vs off | two-sided | wilcoxon holm 1.17e-07 | permutation holm 2.9e-08
+exp_b amplification, gptj6b, seed 20260909 | format: RAG on vs off | two-sided | wilcoxon holm 0.207 | permutation holm 0.413
+exp_b amplification, gptj6b, seed 20260909 | retrieval_priming: RAG on vs off | two-sided | wilcoxon holm 0.00169 | permutation holm 0.00247
+exp_b amplification, gptj6b, seed 31415927 | identity: RAG on vs off | two-sided | wilcoxon holm 4.23e-06 | permutation holm 2.51e-06
+exp_b amplification, gptj6b, seed 31415927 | format: RAG on vs off | two-sided | wilcoxon holm 0.4 | permutation holm 0.555
+exp_b amplification, gptj6b, seed 31415927 | retrieval_priming: RAG on vs off | two-sided | wilcoxon holm 0.12 | permutation holm 0.0663
+exp_b amplification, pythia69b, seed 42 | identity: RAG on vs off | two-sided | wilcoxon holm 0.0048 | permutation holm 0.0118
+exp_b amplification, pythia69b, seed 42 | format: RAG on vs off | two-sided | wilcoxon holm 0.00277 | permutation holm 0.00648
+exp_b amplification, pythia69b, seed 42 | retrieval_priming: RAG on vs off | two-sided | wilcoxon holm 0.000194 | permutation holm 0.00145
+exp_b amplification, pythia69b, seed 20260909 | identity: RAG on vs off | two-sided | wilcoxon holm 0.0447 | permutation holm 0.0976 | DIFFERS
+exp_b amplification, pythia69b, seed 20260909 | format: RAG on vs off | two-sided | wilcoxon holm 0.00272 | permutation holm 0.0976 | DIFFERS
+exp_b amplification, pythia69b, seed 20260909 | retrieval_priming: RAG on vs off | two-sided | wilcoxon holm 1.15e-12 | permutation holm 4.52e-12
+exp_b amplification, pythia69b, seed 31415927 | identity: RAG on vs off | two-sided | wilcoxon holm 0.0677 | permutation holm 0.0902
+exp_b amplification, pythia69b, seed 31415927 | format: RAG on vs off | two-sided | wilcoxon holm 0.00344 | permutation holm 0.034
+exp_b amplification, pythia69b, seed 31415927 | retrieval_priming: RAG on vs off | two-sided | wilcoxon holm 2.1e-09 | permutation holm 2.59e-09
+exp_b amplification, pythia12b, seed 42 | identity: RAG on vs off | two-sided | wilcoxon holm 0.0302 | permutation holm 0.0417
+exp_b amplification, pythia12b, seed 42 | format: RAG on vs off | two-sided | wilcoxon holm 0.0203 | permutation holm 0.0417
+exp_b amplification, pythia12b, seed 42 | retrieval_priming: RAG on vs off | two-sided | wilcoxon holm 1.65e-15 | permutation holm 9.94e-17
+exp_b amplification, pythia12b, seed 20260909 | identity: RAG on vs off | two-sided | wilcoxon holm 0.234 | permutation holm 0.29
+exp_b amplification, pythia12b, seed 20260909 | format: RAG on vs off | two-sided | wilcoxon holm 0.0266 | permutation holm 0.0716 | DIFFERS
+exp_b amplification, pythia12b, seed 20260909 | retrieval_priming: RAG on vs off | two-sided | wilcoxon holm 1.53e-14 | permutation holm 7.03e-15
+exp_b amplification, pythia12b, seed 31415927 | identity: RAG on vs off | two-sided | wilcoxon holm 0.00411 | permutation holm 0.00352
+exp_b amplification, pythia12b, seed 31415927 | format: RAG on vs off | two-sided | wilcoxon holm 0.0189 | permutation holm 0.0292
+exp_b amplification, pythia12b, seed 31415927 | retrieval_priming: RAG on vs off | two-sided | wilcoxon holm 1.62e-16 | permutation holm 1.13e-16
+exp_c window vs K=10, gptj6b, seed 42 | K=0 vs K=10 | less | wilcoxon holm 1.97e-08 | permutation holm 1.25e-10
+exp_c window vs K=10, gptj6b, seed 42 | K=1 vs K=10 | less | wilcoxon holm 1 | permutation holm 0.824
+exp_c window vs K=10, gptj6b, seed 42 | K=2 vs K=10 | less | wilcoxon holm 1 | permutation holm 0.935
+exp_c window vs K=10, gptj6b, seed 42 | K=3 vs K=10 | less | wilcoxon holm 1 | permutation holm 0.935
+exp_c window vs K=10, gptj6b, seed 42 | K=5 vs K=10 | less | wilcoxon holm 0.204 | permutation holm 0.217
+exp_c window vs K=10, gptj6b, seed 20260909 | K=0 vs K=10 | less | wilcoxon holm 1.28e-10 | permutation holm 1.31e-14
+exp_c window vs K=10, gptj6b, seed 20260909 | K=1 vs K=10 | less | wilcoxon holm 1 | permutation holm 1
+exp_c window vs K=10, gptj6b, seed 20260909 | K=2 vs K=10 | less | wilcoxon holm 1 | permutation holm 1
+exp_c window vs K=10, gptj6b, seed 20260909 | K=3 vs K=10 | less | wilcoxon holm 0.956 | permutation holm 1
+exp_c window vs K=10, gptj6b, seed 20260909 | K=5 vs K=10 | less | wilcoxon holm 0.956 | permutation holm 1
+exp_c window vs K=10, gptj6b, seed 31415927 | K=0 vs K=10 | less | wilcoxon holm 3.83e-09 | permutation holm 6.08e-12
+exp_c window vs K=10, gptj6b, seed 31415927 | K=1 vs K=10 | less | wilcoxon holm 0.796 | permutation holm 1
+exp_c window vs K=10, gptj6b, seed 31415927 | K=2 vs K=10 | less | wilcoxon holm 0.796 | permutation holm 1
+exp_c window vs K=10, gptj6b, seed 31415927 | K=3 vs K=10 | less | wilcoxon holm 0.796 | permutation holm 1
+exp_c window vs K=10, gptj6b, seed 31415927 | K=5 vs K=10 | less | wilcoxon holm 0.515 | permutation holm 0.649
+exp_c window vs K=10, pythia69b, seed 42 | K=0 vs K=10 | less | wilcoxon holm 2.94e-13 | permutation holm 3.74e-16
+exp_c window vs K=10, pythia69b, seed 42 | K=1 vs K=10 | less | wilcoxon holm 1 | permutation holm 1
+exp_c window vs K=10, pythia69b, seed 42 | K=2 vs K=10 | less | wilcoxon holm 1 | permutation holm 1
+exp_c window vs K=10, pythia69b, seed 42 | K=3 vs K=10 | less | wilcoxon holm 1 | permutation holm 1
+exp_c window vs K=10, pythia69b, seed 42 | K=5 vs K=10 | less | wilcoxon holm 1 | permutation holm 1
+exp_c window vs K=10, pythia69b, seed 20260909 | K=0 vs K=10 | less | wilcoxon holm 1.58e-09 | permutation holm 7.92e-11
+exp_c window vs K=10, pythia69b, seed 20260909 | K=1 vs K=10 | less | wilcoxon holm 1 | permutation holm 1
+exp_c window vs K=10, pythia69b, seed 20260909 | K=2 vs K=10 | less | wilcoxon holm 1 | permutation holm 1
+exp_c window vs K=10, pythia69b, seed 20260909 | K=3 vs K=10 | less | wilcoxon holm 1 | permutation holm 1
+exp_c window vs K=10, pythia69b, seed 20260909 | K=5 vs K=10 | less | wilcoxon holm 1 | permutation holm 1
+exp_c window vs K=10, pythia69b, seed 31415927 | K=0 vs K=10 | less | wilcoxon holm 9.19e-11 | permutation holm 1.78e-12
+exp_c window vs K=10, pythia69b, seed 31415927 | K=1 vs K=10 | less | wilcoxon holm 1 | permutation holm 1
+exp_c window vs K=10, pythia69b, seed 31415927 | K=2 vs K=10 | less | wilcoxon holm 1 | permutation holm 1
+exp_c window vs K=10, pythia69b, seed 31415927 | K=3 vs K=10 | less | wilcoxon holm 1 | permutation holm 1
+exp_c window vs K=10, pythia69b, seed 31415927 | K=5 vs K=10 | less | wilcoxon holm 1 | permutation holm 1
+exp_c window vs K=10, pythia12b, seed 42 | K=0 vs K=10 | less | wilcoxon holm 8.27e-15 | permutation holm 3.36e-20
+exp_c window vs K=10, pythia12b, seed 42 | K=1 vs K=10 | less | wilcoxon holm 1 | permutation holm 1
+exp_c window vs K=10, pythia12b, seed 42 | K=2 vs K=10 | less | wilcoxon holm 1 | permutation holm 1
+exp_c window vs K=10, pythia12b, seed 42 | K=3 vs K=10 | less | wilcoxon holm 1 | permutation holm 1
+exp_c window vs K=10, pythia12b, seed 42 | K=5 vs K=10 | less | wilcoxon holm 1 | permutation holm 1
+exp_c window vs K=10, pythia12b, seed 20260909 | K=0 vs K=10 | less | wilcoxon holm 8.21e-13 | permutation holm 8.58e-17
+exp_c window vs K=10, pythia12b, seed 20260909 | K=1 vs K=10 | less | wilcoxon holm 1 | permutation holm 1
+exp_c window vs K=10, pythia12b, seed 20260909 | K=2 vs K=10 | less | wilcoxon holm 1 | permutation holm 1
+exp_c window vs K=10, pythia12b, seed 20260909 | K=3 vs K=10 | less | wilcoxon holm 1 | permutation holm 1
+exp_c window vs K=10, pythia12b, seed 20260909 | K=5 vs K=10 | less | wilcoxon holm 1 | permutation holm 1
+exp_c window vs K=10, pythia12b, seed 31415927 | K=0 vs K=10 | less | wilcoxon holm 2.3e-15 | permutation holm 1.93e-21
+exp_c window vs K=10, pythia12b, seed 31415927 | K=1 vs K=10 | less | wilcoxon holm 1 | permutation holm 1
+exp_c window vs K=10, pythia12b, seed 31415927 | K=2 vs K=10 | less | wilcoxon holm 1 | permutation holm 1
+exp_c window vs K=10, pythia12b, seed 31415927 | K=3 vs K=10 | less | wilcoxon holm 1 | permutation holm 1
+exp_c window vs K=10, pythia12b, seed 31415927 | K=5 vs K=10 | less | wilcoxon holm 1 | permutation holm 1
+app_a greedy, gptj6b | history: full vs cleared | RAG on | two-sided | wilcoxon holm 3.32e-07 | permutation holm 4.66e-10
+app_a greedy, gptj6b | retrieval: on vs off | full history | two-sided | wilcoxon holm 0.0024 | permutation holm 0.178 | DIFFERS
+app_b retrieval policy vs per_turn, gptj6b, seed 42 | cumulative | two-sided | wilcoxon holm 0.476 | permutation holm 1
+app_b retrieval policy vs per_turn, gptj6b, seed 42 | first_only | two-sided | wilcoxon holm 0.476 | permutation holm 1
+app_b retrieval policy vs per_turn, gptj6b, seed 20260909 | cumulative | two-sided | wilcoxon holm 0.51 | permutation holm 0.591
+app_b retrieval policy vs per_turn, gptj6b, seed 20260909 | first_only | two-sided | wilcoxon holm 0.484 | permutation holm 0.591
+app_b retrieval policy vs per_turn, gptj6b, seed 31415927 | cumulative | two-sided | wilcoxon holm 1 | permutation holm 1
+app_b retrieval policy vs per_turn, gptj6b, seed 31415927 | first_only | two-sided | wilcoxon holm 1 | permutation holm 1
+app_a greedy, pythia69b | history: full vs cleared | RAG on | two-sided | wilcoxon holm 8.83e-17 | permutation holm 1.03e-25
+app_a greedy, pythia69b | retrieval: on vs off | full history | two-sided | wilcoxon holm 1.64e-05 | permutation holm 9.51e-05
+app_b retrieval policy vs per_turn, pythia69b, seed 42 | cumulative | two-sided | wilcoxon holm 1 | permutation holm 1
+app_b retrieval policy vs per_turn, pythia69b, seed 42 | first_only | two-sided | wilcoxon holm 1 | permutation holm 1
+app_b retrieval policy vs per_turn, pythia69b, seed 20260909 | cumulative | two-sided | wilcoxon holm 0.288 | permutation holm 0.556
+app_b retrieval policy vs per_turn, pythia69b, seed 20260909 | first_only | two-sided | wilcoxon holm 0.951 | permutation holm 0.964
+app_b retrieval policy vs per_turn, pythia69b, seed 31415927 | cumulative | two-sided | wilcoxon holm 0.15 | permutation holm 0.179
+app_b retrieval policy vs per_turn, pythia69b, seed 31415927 | first_only | two-sided | wilcoxon holm 0.874 | permutation holm 0.776
+app_a greedy, pythia12b | history: full vs cleared | RAG on | two-sided | wilcoxon holm 2.56e-11 | permutation holm 2.78e-17
+app_a greedy, pythia12b | retrieval: on vs off | full history | two-sided | wilcoxon holm 0.00017 | permutation holm 0.000346
+app_b retrieval policy vs per_turn, pythia12b, seed 42 | cumulative | two-sided | wilcoxon holm 0.531 | permutation holm 0.55
+app_b retrieval policy vs per_turn, pythia12b, seed 42 | first_only | two-sided | wilcoxon holm 0.807 | permutation holm 0.935
+app_b retrieval policy vs per_turn, pythia12b, seed 20260909 | cumulative | two-sided | wilcoxon holm 0.867 | permutation holm 1
+app_b retrieval policy vs per_turn, pythia12b, seed 20260909 | first_only | two-sided | wilcoxon holm 0.169 | permutation holm 0.274
+app_b retrieval policy vs per_turn, pythia12b, seed 31415927 | cumulative | two-sided | wilcoxon holm 0.833 | permutation holm 0.938
+app_b retrieval policy vs per_turn, pythia12b, seed 31415927 | first_only | two-sided | wilcoxon holm 0.833 | permutation holm 0.938
+tests: 132 same verdict at 0.05: 127 different: 5

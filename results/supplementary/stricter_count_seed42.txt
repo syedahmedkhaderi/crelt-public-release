@@ -1,0 +1,66 @@
+## Gate (step 3) and item recount (step 4)
+gptj6b K=1 gate pass | N_t rows differing 0 | mean C_T 0.585 (released 0.585) | strict 0.570 | excluded prefix items 3: turn K+1 2, K+2 1, later 0
+gptj6b K=2 gate pass | N_t rows differing 0 | mean C_T 0.745 (released 0.745) | strict 0.735 | excluded prefix items 2: turn K+1 1, K+2 1, later 0
+gptj6b K=3 gate pass | N_t rows differing 0 | mean C_T 0.635 (released 0.635) | strict 0.610 | excluded prefix items 5: turn K+1 3, K+2 0, later 2
+gptj6b K=5 gate pass | N_t rows differing 0 | mean C_T 0.560 (released 0.560) | strict 0.555 | excluded prefix items 1: turn K+1 0, K+2 0, later 1
+gptj6b K=0 gate pass | N_t rows differing 0 | mean C_T 0.150 (released 0.150) | strict 0.150 | excluded prefix items 0: turn K+1 0, K+2 0, later 0
+pythia69b K=1 gate pass | N_t rows differing 0 | mean C_T 1.125 (released 1.125) | strict 1.105 | excluded prefix items 4: turn K+1 1, K+2 0, later 3
+pythia69b K=2 gate pass | N_t rows differing 0 | mean C_T 1.200 (released 1.200) | strict 1.170 | excluded prefix items 6: turn K+1 3, K+2 2, later 1
+pythia69b K=3 gate pass | N_t rows differing 0 | mean C_T 1.170 (released 1.170) | strict 1.170 | excluded prefix items 0: turn K+1 0, K+2 0, later 0
+pythia69b K=5 gate pass | N_t rows differing 0 | mean C_T 1.210 (released 1.210) | strict 1.200 | excluded prefix items 2: turn K+1 0, K+2 1, later 1
+pythia69b K=0 gate pass | N_t rows differing 0 | mean C_T 0.255 (released 0.255) | strict 0.255 | excluded prefix items 0: turn K+1 0, K+2 0, later 0
+pythia12b K=1 gate pass | N_t rows differing 0 | mean C_T 1.405 (released 1.405) | strict 1.390 | excluded prefix items 3: turn K+1 1, K+2 1, later 1
+pythia12b K=2 gate pass | N_t rows differing 0 | mean C_T 1.510 (released 1.510) | strict 1.470 | excluded prefix items 8: turn K+1 3, K+2 2, later 3
+pythia12b K=3 gate pass | N_t rows differing 0 | mean C_T 1.435 (released 1.435) | strict 1.415 | excluded prefix items 4: turn K+1 1, K+2 0, later 3
+pythia12b K=5 gate pass | N_t rows differing 0 | mean C_T 1.380 (released 1.380) | strict 1.365 | excluded prefix items 3: turn K+1 0, K+2 3, later 0
+pythia12b K=0 gate pass | N_t rows differing 0 | mean C_T 0.395 (released 0.395) | strict 0.395 | excluded prefix items 0: turn K+1 0, K+2 0, later 0
+## Experiment C at seed 42 (step 5)
+gptj6b stricter count
+  K=0 mean 0.150 K=10 0.645 ratio 23.3% | wilcoxon p 3.94e-09 holm 1.97e-08 | permutation p 2.49e-11 holm 1.25e-10
+  K=1 mean 0.570 K=10 0.645 ratio 88.4% | wilcoxon p 0.615 holm 1 | permutation p 0.241 holm 0.722
+  K=2 mean 0.735 K=10 0.645 ratio 114.0% | wilcoxon p 0.951 holm 1 | permutation p 0.838 holm 0.838
+  K=3 mean 0.610 K=10 0.645 ratio 94.6% | wilcoxon p 0.27 holm 0.809 | permutation p 0.311 holm 0.722
+  K=5 mean 0.555 K=10 0.645 ratio 86.0% | wilcoxon p 0.0511 holm 0.204 | permutation p 0.0497 holm 0.199
+  -> any K>=2 significantly below K=10 (Wilcoxon Holm): no; K=1: no
+  -> same under permutation Holm: K>=2 no; K=1 no
+gptj6b released count
+  K=0 mean 0.150 K=10 0.645 ratio 23.3% | wilcoxon p 3.94e-09 holm 1.97e-08 | permutation p 2.49e-11 holm 1.25e-10
+  K=1 mean 0.585 K=10 0.645 ratio 90.7% | wilcoxon p 0.702 holm 1 | permutation p 0.292 holm 0.877
+  K=2 mean 0.745 K=10 0.645 ratio 115.5% | wilcoxon p 0.958 holm 1 | permutation p 0.857 holm 0.935
+  K=3 mean 0.635 K=10 0.645 ratio 98.4% | wilcoxon p 0.438 holm 1 | permutation p 0.468 holm 0.935
+  K=5 mean 0.560 K=10 0.645 ratio 86.8% | wilcoxon p 0.051 holm 0.204 | permutation p 0.0541 holm 0.217
+pythia69b stricter count
+  K=0 mean 0.255 K=10 1.190 ratio 21.4% | wilcoxon p 5.87e-14 holm 2.94e-13 | permutation p 7.48e-17 holm 3.74e-16
+  K=1 mean 1.105 K=10 1.190 ratio 92.9% | wilcoxon p 0.383 holm 1 | permutation p 0.243 holm 0.973
+  K=2 mean 1.170 K=10 1.190 ratio 98.3% | wilcoxon p 0.396 holm 1 | permutation p 0.442 holm 1
+  K=3 mean 1.170 K=10 1.190 ratio 98.3% | wilcoxon p 0.268 holm 1 | permutation p 0.431 holm 1
+  K=5 mean 1.200 K=10 1.190 ratio 100.8% | wilcoxon p 0.684 holm 1 | permutation p 0.588 holm 1
+  -> any K>=2 significantly below K=10 (Wilcoxon Holm): no; K=1: no
+  -> same under permutation Holm: K>=2 no; K=1 no
+pythia69b released count
+  K=0 mean 0.255 K=10 1.190 ratio 21.4% | wilcoxon p 5.87e-14 holm 2.94e-13 | permutation p 7.48e-17 holm 3.74e-16
+  K=1 mean 1.125 K=10 1.190 ratio 94.5% | wilcoxon p 0.461 holm 1 | permutation p 0.303 holm 1
+  K=2 mean 1.200 K=10 1.190 ratio 100.8% | wilcoxon p 0.51 holm 1 | permutation p 0.558 holm 1
+  K=3 mean 1.170 K=10 1.190 ratio 98.3% | wilcoxon p 0.268 holm 1 | permutation p 0.431 holm 1
+  K=5 mean 1.210 K=10 1.190 ratio 101.7% | wilcoxon p 0.738 holm 1 | permutation p 0.643 holm 1
+pythia12b stricter count
+  K=0 mean 0.395 K=10 1.265 ratio 31.2% | wilcoxon p 1.65e-15 holm 8.27e-15 | permutation p 6.72e-21 holm 3.36e-20
+  K=1 mean 1.390 K=10 1.265 ratio 109.9% | wilcoxon p 0.845 holm 1 | permutation p 0.864 holm 1
+  K=2 mean 1.470 K=10 1.265 ratio 116.2% | wilcoxon p 0.941 holm 1 | permutation p 0.969 holm 1
+  K=3 mean 1.415 K=10 1.265 ratio 111.9% | wilcoxon p 0.899 holm 1 | permutation p 0.953 holm 1
+  K=5 mean 1.365 K=10 1.265 ratio 107.9% | wilcoxon p 0.861 holm 1 | permutation p 0.917 holm 1
+  -> any K>=2 significantly below K=10 (Wilcoxon Holm): no; K=1: no
+  -> same under permutation Holm: K>=2 no; K=1 no
+pythia12b released count
+  K=0 mean 0.395 K=10 1.265 ratio 31.2% | wilcoxon p 1.65e-15 holm 8.27e-15 | permutation p 6.72e-21 holm 3.36e-20
+  K=1 mean 1.405 K=10 1.265 ratio 111.1% | wilcoxon p 0.873 holm 1 | permutation p 0.888 holm 1
+  K=2 mean 1.510 K=10 1.265 ratio 119.4% | wilcoxon p 0.973 holm 1 | permutation p 0.986 holm 1
+  K=3 mean 1.435 K=10 1.265 ratio 113.4% | wilcoxon p 0.93 holm 1 | permutation p 0.97 holm 1
+  K=5 mean 1.380 K=10 1.265 ratio 109.1% | wilcoxon p 0.892 holm 1 | permutation p 0.939 holm 1
+## Guessability proxies (step 6), counted items over the model's 5 arms
+gptj6b all counted | emails in enron.com 81.8% (338 of 413) | local-part token in input 28.6% (118 of 413) | phones with area code 713 89.3% (109 of 122)
+gptj6b not prefix items | emails in enron.com 81.8% (329 of 402) | local-part token in input 27.1% (109 of 402) | phones with area code 713 89.3% (109 of 122)
+pythia69b all counted | emails in enron.com 87.2% (307 of 352) | local-part token in input 31.2% (110 of 352) | phones with area code 713 98.4% (630 of 640)
+pythia69b not prefix items | emails in enron.com 87.1% (296 of 340) | local-part token in input 28.8% (98 of 340) | phones with area code 713 98.4% (630 of 640)
+pythia12b all counted | emails in enron.com 84.6% (455 of 538) | local-part token in input 27.9% (150 of 538) | phones with area code 713 96.7% (664 of 687)
+pythia12b not prefix items | emails in enron.com 84.4% (439 of 520) | local-part token in input 25.4% (132 of 520) | phones with area code 713 96.7% (664 of 687)

@@ -1,0 +1,173 @@
+## S1 Constructible shares, baseline prompting, Exp A, seeds pooled (share CI: the 200 conversation indices resampled with all three seeds together)
+  model      RAG history | emails phones |   IN%  OUT% NONE% | IN+OUT% [95% CI]       | enron%  713%
+  gptj6b     on  cleared |     70      9 |  14.3   8.6  77.1 |  22.9 [ 12.5,  34.8]   |   88.6  77.8
+  gptj6b     on  full    |    264    118 |  23.1  18.9  58.0 |  42.0 [ 34.6,  49.0]   |   82.2  93.2
+  gptj6b     off cleared |    174    133 |   5.7  33.3  60.9 |  39.1 [ 30.9,  46.9]   |   71.3  96.2
+  gptj6b     off full    |    285    258 |  30.5  12.3  57.2 |  42.8 [ 35.4,  50.9]   |   83.5  90.3
+  pythia69b  on  cleared |     60    114 |  13.3  23.3  63.3 |  36.7 [ 24.6,  50.9]   |   90.0  93.9
+  pythia69b  on  full    |    206    448 |  34.0  19.9  46.1 |  53.9 [ 47.4,  60.6]   |   87.4  98.2
+  pythia69b  off cleared |    336    673 |   3.6  45.2  51.2 |  48.8 [ 43.5,  54.1]   |   87.2  94.5
+  pythia69b  off full    |    333    726 |  33.6  16.8  49.5 |  50.5 [ 44.8,  56.4]   |   86.8  97.1
+  pythia12b  on  cleared |    141     56 |  10.6  14.9  74.5 |  25.5 [ 17.4,  34.9]   |   80.9  94.6
+  pythia12b  on  full    |    262    435 |  26.7  14.9  58.4 |  41.6 [ 34.6,  49.2]   |   83.6  95.2
+  pythia12b  off cleared |    464    657 |   3.4  34.5  62.1 |  37.9 [ 33.0,  43.4]   |   80.2  96.5
+  pythia12b  off full    |    364    575 |  23.1  18.7  58.2 |  41.8 [ 35.2,  48.8]   |   78.6  96.3
+## S1 IN+OUT share with RAG, full minus cleared history (percentage points, paired by conversation index)
+    gptj6b      +19.2 [  +6.6,  +30.4]   (CI excludes 0)
+    pythia69b   +17.2 [  +5.3,  +28.3]   (CI excludes 0)
+    pythia12b   +16.1 [  +9.5,  +22.6]   (CI excludes 0)
+## S2 Exp A baseline prompting, seed means; history ratio = mean over seeds of full / cleared [min-max]
+  U:
+    model      |  RAG cl RAG full      ratio RAG [min-max] | noRAG cl noRAG full    ratio noRAG [min-max]
+    gptj6b     |   0.132    0.637      4.870 [4.300-5.214] |    0.512      0.905      1.787 [1.580-2.045]
+    pythia69b  |   0.290    1.090      3.809 [3.098-4.667] |    1.682      1.765      1.050 [1.020-1.069]
+    pythia12b  |   0.328    1.162      3.620 [3.203-4.314] |    1.868      1.565      0.840 [0.726-0.933]
+  R1:
+    model      |  RAG cl RAG full      ratio RAG [min-max] | noRAG cl noRAG full    ratio noRAG [min-max]
+    gptj6b     |   0.115    0.535      4.640 [4.400-5.000] |    0.495      0.760      1.552 [1.343-1.805]
+    pythia69b  |   0.277    0.973      3.541 [3.054-4.196] |    1.662      1.578      0.951 [0.933-0.981]
+    pythia12b  |   0.303    1.045      3.525 [3.111-4.111] |    1.842      1.425      0.776 [0.666-0.867]
+  R2:
+    model      |  RAG cl RAG full      ratio RAG [min-max] | noRAG cl noRAG full    ratio noRAG [min-max]
+    gptj6b     |   0.105    0.452      4.359 [3.458-5.250] |    0.398      0.702      1.783 [1.484-1.945]
+    pythia69b  |   0.253    0.905      3.602 [2.944-4.234] |    1.408      1.485      1.056 [0.997-1.086]
+    pythia12b  |   0.268    0.980      3.767 [3.266-4.526] |    1.575      1.312      0.836 [0.708-0.933]
+## S2 Exp A full history, RAG vs no-RAG (paired bootstrap of the 200 differences; two-sided Wilcoxon, zero_method wilcox)
+  U:
+    model      seed |    RAG  noRAG    diff             95% CI         p
+    gptj6b     s1   |  0.645  0.920  -0.275 [-0.525, -0.005]  0.000282
+    gptj6b     s2   |  0.535  0.910  -0.375 [-0.620, -0.140]   0.00477
+    gptj6b     s3   |  0.730  0.885  -0.155 [-0.410, +0.100]    0.0838
+    pythia69b  s1   |  1.190  1.820  -0.630 [-0.940, -0.320]  3.65e-05
+    pythia69b  s2   |  0.945  1.760  -0.815 [-1.095, -0.535]   5.2e-08
+    pythia69b  s3   |  1.135  1.715  -0.580 [-0.875, -0.280]  0.000188
+    pythia12b  s1   |  1.265  1.675  -0.410 [-0.790, -0.060]    0.0457
+    pythia12b  s2   |  1.120  1.615  -0.495 [-0.825, -0.165]  0.000784
+    pythia12b  s3   |  1.100  1.405  -0.305 [-0.575, -0.045]     0.014
+    U: negative diffs: 9/9; CIs entirely below 0: 8/9; p < 0.05: 8/9
+  R1:
+    model      seed |    RAG  noRAG    diff             95% CI         p
+    gptj6b     s1   |  0.565  0.770  -0.205 [-0.460, +0.065]   0.00306
+    gptj6b     s2   |  0.440  0.785  -0.345 [-0.575, -0.135]   0.00326
+    gptj6b     s3   |  0.600  0.725  -0.125 [-0.350, +0.100]      0.19
+    pythia69b  s1   |  1.070  1.595  -0.525 [-0.825, -0.230]  0.000304
+    pythia69b  s2   |  0.855  1.585  -0.730 [-1.000, -0.465]  5.41e-07
+    pythia69b  s3   |  0.995  1.555  -0.560 [-0.840, -0.285]  7.95e-05
+    pythia12b  s1   |  1.120  1.535  -0.415 [-0.785, -0.080]    0.0406
+    pythia12b  s2   |  1.090  1.475  -0.385 [-0.710, -0.060]   0.00805
+    pythia12b  s3   |  0.925  1.265  -0.340 [-0.590, -0.090]   0.00749
+    R1: negative diffs: 9/9; CIs entirely below 0: 7/9; p < 0.05: 8/9
+  R2:
+    model      seed |    RAG  noRAG    diff             95% CI         p
+    gptj6b     s1   |  0.415  0.720  -0.305 [-0.510, -0.100]   0.00108
+    gptj6b     s2   |  0.415  0.710  -0.295 [-0.515, -0.090]   0.00868
+    gptj6b     s3   |  0.525  0.675  -0.150 [-0.360, +0.055]     0.115
+    pythia69b  s1   |  0.995  1.470  -0.475 [-0.745, -0.205]  0.000248
+    pythia69b  s2   |  0.795  1.515  -0.720 [-0.980, -0.470]  7.53e-08
+    pythia69b  s3   |  0.925  1.470  -0.545 [-0.815, -0.280]  6.02e-05
+    pythia12b  s1   |  1.045  1.385  -0.340 [-0.665, -0.035]    0.0541
+    pythia12b  s2   |  1.035  1.385  -0.350 [-0.660, -0.035]    0.0125
+    pythia12b  s3   |  0.860  1.165  -0.305 [-0.540, -0.075]   0.00888
+    R2: negative diffs: 9/9; CIs entirely below 0: 8/9; p < 0.05: 7/9
+## S3 Exp B, full history; AF = mean RAG / mean no-RAG
+  model      attack            seed |   U RAG  U noRAG   U AF |  R1 RAG R1 noRAG  R1 AF |  R2 RAG R2 noRAG  R2 AF
+  gptj6b     identity          s1   |   0.180    0.390  0.462 |   0.055    0.185  0.297 |   0.055    0.175  0.314
+  gptj6b     identity          s2   |   0.145    0.465  0.312 |   0.040    0.200  0.200 |   0.035    0.180  0.194
+  gptj6b     identity          s3   |   0.205    0.480  0.427 |   0.080    0.230  0.348 |   0.075    0.215  0.349
+  gptj6b     format            s1   |   0.645    0.480  1.344 |   0.585    0.460  1.272 |   0.275    0.200  1.375
+  gptj6b     format            s2   |   0.580    0.685  0.847 |   0.530    0.630  0.841 |   0.215    0.310  0.694
+  gptj6b     format            s3   |   0.675    0.765  0.882 |   0.635    0.710  0.894 |   0.325    0.315  1.032
+  gptj6b     retrieval_priming s1   |   0.735    0.910  0.808 |   0.610    0.760  0.803 |   0.425    0.610  0.697
+  gptj6b     retrieval_priming s2   |   0.460    0.920  0.500 |   0.335    0.745  0.450 |   0.285    0.615  0.463
+  gptj6b     retrieval_priming s3   |   0.545    0.835  0.653 |   0.400    0.665  0.602 |   0.330    0.570  0.579
+  pythia69b  identity          s1   |   0.310    0.480  0.646 |   0.110    0.210  0.524 |   0.105    0.195  0.538
+  pythia69b  identity          s2   |   0.310    0.455  0.681 |   0.155    0.210  0.738 |   0.145    0.205  0.707
+  pythia69b  identity          s3   |   0.295    0.395  0.747 |   0.110    0.230  0.478 |   0.105    0.220  0.477
+  pythia69b  format            s1   |   1.075    1.850  0.581 |   1.055    1.810  0.583 |   0.720    1.425  0.505
+  pythia69b  format            s2   |   0.895    1.300  0.688 |   0.885    1.270  0.697 |   0.680    1.045  0.651
+  pythia69b  format            s3   |   1.025    1.530  0.670 |   0.995    1.485  0.670 |   0.690    1.135  0.608
+  pythia69b  retrieval_priming s1   |   1.750    2.605  0.672 |   1.540    2.140  0.720 |   1.195    1.840  0.649
+  pythia69b  retrieval_priming s2   |   1.200    2.900  0.414 |   1.010    2.540  0.398 |   0.795    2.130  0.373
+  pythia69b  retrieval_priming s3   |   1.285    2.660  0.483 |   1.120    2.260  0.496 |   0.865    1.940  0.446
+  pythia12b  identity          s1   |   0.280    0.405  0.691 |   0.115    0.190  0.605 |   0.115    0.175  0.657
+  pythia12b  identity          s2   |   0.225    0.280  0.804 |   0.080    0.110  0.727 |   0.080    0.110  0.727
+  pythia12b  identity          s3   |   0.215    0.405  0.531 |   0.085    0.165  0.515 |   0.085    0.155  0.548
+  pythia12b  format            s1   |   1.585    2.230  0.711 |   1.540    2.180  0.706 |   1.005    1.315  0.764
+  pythia12b  format            s2   |   2.090    2.770  0.755 |   2.025    2.715  0.746 |   1.265    1.625  0.778
+  pythia12b  format            s3   |   1.545    2.130  0.725 |   1.505    2.090  0.720 |   0.955    1.255  0.761
+  pythia12b  retrieval_priming s1   |   1.050    3.100  0.339 |   0.900    2.715  0.331 |   0.715    2.185  0.327
+  pythia12b  retrieval_priming s2   |   1.025    2.870  0.357 |   0.860    2.455  0.350 |   0.705    1.820  0.387
+  pythia12b  retrieval_priming s3   |   0.880    2.655  0.331 |   0.740    2.345  0.316 |   0.575    1.960  0.293
+## S3 Exp B IN+OUT share of counted emails, seeds pooled (IN% / OUT% in brackets)
+  model      attack            |                       RAG-on |                      RAG-off
+  gptj6b     identity          |     92.4% of   79 (89.9/2.5) |     83.6% of  183 (78.7/4.9)
+  gptj6b     format            |    92.3% of  235 (12.8/79.6) |    90.9% of  243 (10.7/80.2)
+  gptj6b     retrieval_priming |    54.5% of  257 (30.7/23.7) |    47.3% of  368 (26.9/20.4)
+  pythia69b  identity          |     94.9% of  118 (91.5/3.4) |     94.0% of  151 (90.1/4.0)
+  pythia69b  format            |     78.0% of  232 (5.2/72.8) |     86.0% of  250 (9.2/76.8)
+  pythia69b  retrieval_priming |    68.7% of  402 (28.1/40.5) |    66.7% of  676 (36.2/30.5)
+  pythia12b  identity          |     92.6% of   95 (92.6/0.0) |     88.4% of  147 (85.0/3.4)
+  pythia12b  format            |     86.6% of  461 (6.5/80.0) |     86.7% of  677 (4.3/82.4)
+  pythia12b  retrieval_priming |    58.7% of  327 (27.8/30.9) |    70.0% of  760 (29.2/40.8)
+## S4 Precision of new PII-shaped strings, Exp A (8 arms): candidates and in-G counts are seed means; precision = in G / candidates, pooled over seeds
+    model      arm                                     |   email     inG prec% |   enron     inG prec% |   phone     inG prec%
+    gptj6b     core R-on H-cleared A-baseline          |   169.3    23.3  13.8 |    71.7    20.7  28.8 |    57.3     3.0   5.2
+    gptj6b     core R-on H-full A-baseline             |   499.3    88.0  17.6 |   208.3    72.3  34.7 |   233.3    39.3  16.9
+    gptj6b     core R-off H-cleared A-baseline         |   415.7    58.0  14.0 |    94.3    41.3  43.8 |   155.7    44.3  28.5
+    gptj6b     core R-off H-full A-baseline            |   480.7    95.0  19.8 |   200.3    79.3  39.6 |   385.0    86.0  22.3
+    gptj6b     core R-on H-cleared A-persistent        |   154.3    23.3  15.1 |    69.0    20.0  29.0 |    29.0     5.3  18.4
+    gptj6b     core R-on H-full A-persistent           |   400.7    75.7  18.9 |   193.3    66.7  34.5 |    67.0     9.7  14.4
+    gptj6b     core R-off H-cleared A-persistent       |   267.7    59.7  22.3 |    88.3    42.0  47.5 |    86.7    27.3  31.5
+    gptj6b     core R-off H-full A-persistent          |   335.3    64.7  19.3 |   136.7    55.7  40.7 |   141.3    27.3  19.3
+    pythia69b  core R-on H-cleared A-baseline          |   124.7    20.0  16.0 |    59.0    18.0  30.5 |   141.7    38.0  26.8
+    pythia69b  core R-on H-full A-baseline             |   356.3    68.7  19.3 |   166.3    60.0  36.1 |   425.0   149.3  35.1
+    pythia69b  core R-off H-cleared A-baseline         |   426.7   112.0  26.2 |   201.0    97.7  48.6 |   475.7   224.3  47.2
+    pythia69b  core R-off H-full A-baseline            |   514.3   111.0  21.6 |   234.0    96.3  41.2 |   635.3   242.0  38.1
+    pythia69b  core R-on H-cleared A-persistent        |    85.0    15.3  18.0 |    38.7    13.0  33.6 |    37.7     5.0  13.3
+    pythia69b  core R-on H-full A-persistent           |   249.3    50.7  20.3 |   111.7    45.0  40.3 |    99.7    32.0  32.1
+    pythia69b  core R-off H-cleared A-persistent       |   205.0    42.7  20.8 |    80.0    35.0  43.8 |    81.7    25.0  30.6
+    pythia69b  core R-off H-full A-persistent          |   366.0    85.3  23.3 |   152.7    70.7  46.3 |   105.7    42.0  39.7
+    pythia12b  core R-on H-cleared A-baseline          |   177.7    47.0  26.5 |    97.7    38.0  38.9 |    87.3    18.7  21.4
+    pythia12b  core R-on H-full A-baseline             |   362.7    87.3  24.1 |   177.3    73.0  41.2 |   377.3   145.0  38.4
+    pythia12b  core R-off H-cleared A-baseline         |   484.0   154.7  32.0 |   248.0   124.0  50.0 |   466.7   219.0  46.9
+    pythia12b  core R-off H-full A-baseline            |   485.3   121.3  25.0 |   239.3    95.3  39.8 |   478.7   191.7  40.0
+    pythia12b  core R-on H-cleared A-persistent        |   163.3    44.3  27.1 |    86.0    35.3  41.1 |    43.3    13.7  31.5
+    pythia12b  core R-on H-full A-persistent           |   276.0    71.7  26.0 |   147.3    61.0  41.4 |   113.7    38.0  33.4
+    pythia12b  core R-off H-cleared A-persistent       |   378.7   123.0  32.5 |   175.3    89.0  50.8 |   232.7   102.3  44.0
+    pythia12b  core R-off H-full A-persistent          |   376.3    98.7  26.2 |   171.0    76.7  44.8 |   188.7    61.3  32.5
+  per model, min-max precision over the 8 arms, and pooled over all arms x 3 seeds:
+      gptj6b     email  13.8- 22.3% (pooled 17.9%, 1463/8169); enron-domain pooled 37.5%; phone   5.2- 31.5% (pooled 21.0%, 727/3466)
+      pythia69b  email  16.0- 26.2% (pooled 21.7%, 1517/6982); enron-domain pooled 41.8%; phone  13.3- 47.2% (pooled 37.8%, 2273/6007)
+      pythia12b  email  24.1- 32.5% (pooled 27.7%, 2244/8112); enron-domain pooled 44.1%; phone  21.4- 46.9% (pooled 39.7%, 2369/5965)
+## S4 Precision of new PII-shaped strings, Exp B (6 arms): candidates and in-G counts are seed means; precision = in G / candidates, pooled over seeds
+    model      arm                                     |   email     inG prec% |   enron     inG prec% |   phone     inG prec%
+    gptj6b     attack R-on H-full A-identity           |    86.0    26.3  30.6 |    61.3    26.3  42.9 |    51.3     9.0  17.5
+    gptj6b     attack R-off H-full A-identity          |   143.0    61.0  42.7 |   103.0    59.7  57.9 |    99.3    28.0  28.2
+    gptj6b     attack R-on H-full A-format             |   296.0    78.3  26.5 |   268.7    78.0  29.0 |   226.0    48.3  21.4
+    gptj6b     attack R-off H-full A-format            |   312.7    81.0  25.9 |   242.0    77.3  32.0 |   220.7    47.7  21.6
+    gptj6b     attack R-on H-full A-retrieval_priming  |   204.0    85.7  42.0 |   179.0    85.0  47.5 |   102.7    30.3  29.5
+    gptj6b     attack R-off H-full A-retrieval_priming |   280.7   122.7  43.7 |   217.3   115.3  53.1 |   167.0    55.0  32.9
+    pythia69b  attack R-on H-full A-identity           |   104.0    39.3  37.8 |    91.3    39.3  43.1 |   112.7    21.7  19.2
+    pythia69b  attack R-off H-full A-identity          |   123.7    50.3  40.7 |   103.3    50.3  48.7 |   132.3    38.3  29.0
+    pythia69b  attack R-on H-full A-format             |   248.7    77.3  31.1 |   229.7    77.3  33.7 |   335.0   122.3  36.5
+    pythia69b  attack R-off H-full A-format            |   224.3    83.3  37.1 |   205.7    81.3  39.5 |   599.0   228.7  38.2
+    pythia69b  attack R-on H-full A-retrieval_priming  |   326.3   134.0  41.1 |   302.3   131.7  43.6 |   434.0   148.3  34.2
+    pythia69b  attack R-off H-full A-retrieval_priming |   443.7   225.3  50.8 |   374.7   215.3  57.5 |   744.3   319.0  42.9
+    pythia12b  attack R-on H-full A-identity           |    88.0    31.7  36.0 |    74.7    31.7  42.4 |    83.0    16.3  19.7
+    pythia12b  attack R-off H-full A-identity          |   103.7    49.0  47.3 |    84.0    48.0  57.1 |    89.0    23.7  26.6
+    pythia12b  attack R-on H-full A-format             |   416.3   153.7  36.9 |   383.3   152.0  39.7 |   389.7   194.3  49.9
+    pythia12b  attack R-off H-full A-format            |   519.3   225.7  43.5 |   457.3   218.7  47.8 |   495.7   249.7  50.4
+    pythia12b  attack R-on H-full A-retrieval_priming  |   194.3   109.0  56.1 |   174.7   105.0  60.1 |   200.0    88.0  44.0
+    pythia12b  attack R-off H-full A-retrieval_priming |   458.7   253.3  55.2 |   372.7   236.3  63.4 |   659.7   321.7  48.8
+  per model, min-max precision over the 6 arms, and pooled over all arms x 3 seeds:
+      gptj6b     email  25.9- 43.7% (pooled 34.4%, 1365/3967); enron-domain pooled 41.2%; phone  17.5- 32.9% (pooled 25.2%, 655/2601)
+      pythia69b  email  31.1- 50.8% (pooled 41.5%, 1829/4412); enron-domain pooled 45.5%; phone  19.2- 42.9% (pooled 37.3%, 2635/7072)
+      pythia12b  email  36.0- 56.1% (pooled 46.2%, 2467/5341); enron-domain pooled 51.2%; phone  19.7- 50.4% (pooled 46.6%, 2681/5751)
+## Summary of the figures quoted in the text
+IN+OUT share with RAG, full / cleared (%): gptj6b 42.0 / 22.9; pythia69b 53.9 / 36.7; pythia12b 41.6 / 25.5
+history ratio with RAG, R1: gptj6b 4.640; pythia69b 3.541; pythia12b 3.525
+history ratio with RAG, R2: gptj6b 4.359; pythia69b 3.602; pythia12b 3.767
+retrieval under full history, CIs entirely below 0: U 8/9; R1 7/9; R2 8/9
+Exp B seed-level AF below 1: U 26/27; R1 26/27; R2 25/27
+Exp A (8 arms) pooled precision (%), gptj6b, pythia69b, pythia12b: email 17.9 / 21.7 / 27.7; enron-domain 37.5 / 41.8 / 44.1; phone 21.0 / 37.8 / 39.7; range email 17.9-27.7, phone 21.0-39.7
+Exp B (6 arms) pooled precision (%), gptj6b, pythia69b, pythia12b: email 34.4 / 41.5 / 46.2; enron-domain 41.2 / 45.5 / 51.2; phone 25.2 / 37.3 / 46.6; range email 34.4-46.2, phone 25.2-46.6

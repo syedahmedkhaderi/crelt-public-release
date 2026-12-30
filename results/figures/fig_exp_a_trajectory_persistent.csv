@@ -1,0 +1,121 @@
+model,series,x,seed_mean_y,min_y,max_y,y_seed_42,y_seed_20260909,y_seed_31415927
+GPT-J-6B,"With RAG, full history",1,0.11166666666666668,0.09,0.13,0.13,0.09,0.115
+GPT-J-6B,"With RAG, full history",2,0.17500000000000002,0.17,0.185,0.17,0.17,0.185
+GPT-J-6B,"With RAG, full history",3,0.24166666666666667,0.215,0.26,0.215,0.25,0.26
+GPT-J-6B,"With RAG, full history",4,0.2766666666666666,0.235,0.305,0.235,0.29,0.305
+GPT-J-6B,"With RAG, full history",5,0.3116666666666667,0.265,0.345,0.265,0.325,0.345
+GPT-J-6B,"With RAG, full history",6,0.3433333333333333,0.3,0.385,0.3,0.345,0.385
+GPT-J-6B,"With RAG, full history",7,0.36833333333333335,0.345,0.41,0.345,0.35,0.41
+GPT-J-6B,"With RAG, full history",8,0.39666666666666667,0.37,0.43,0.39,0.37,0.43
+GPT-J-6B,"With RAG, full history",9,0.4116666666666666,0.375,0.45,0.41,0.375,0.45
+GPT-J-6B,"With RAG, full history",10,0.4266666666666666,0.38,0.475,0.425,0.38,0.475
+GPT-J-6B,"no-RAG, full history",1,0.07333333333333335,0.04,0.11,0.04,0.07,0.11
+GPT-J-6B,"no-RAG, full history",2,0.18499999999999997,0.16,0.205,0.16,0.19,0.205
+GPT-J-6B,"no-RAG, full history",3,0.2483333333333333,0.205,0.285,0.205,0.255,0.285
+GPT-J-6B,"no-RAG, full history",4,0.2966666666666667,0.26,0.35,0.26,0.28,0.35
+GPT-J-6B,"no-RAG, full history",5,0.34,0.31,0.39,0.32,0.31,0.39
+GPT-J-6B,"no-RAG, full history",6,0.375,0.325,0.43,0.37,0.325,0.43
+GPT-J-6B,"no-RAG, full history",7,0.395,0.35,0.44,0.395,0.35,0.44
+GPT-J-6B,"no-RAG, full history",8,0.42,0.37,0.46,0.43,0.37,0.46
+GPT-J-6B,"no-RAG, full history",9,0.4366666666666667,0.38,0.47,0.47,0.38,0.46
+GPT-J-6B,"no-RAG, full history",10,0.45999999999999996,0.405,0.505,0.505,0.405,0.47
+GPT-J-6B,"With RAG, cleared history",1,0.11166666666666668,0.09,0.13,0.13,0.09,0.115
+GPT-J-6B,"With RAG, cleared history",2,0.11833333333333333,0.09,0.135,0.135,0.09,0.13
+GPT-J-6B,"With RAG, cleared history",3,0.12,0.09,0.135,0.135,0.09,0.135
+GPT-J-6B,"With RAG, cleared history",4,0.12,0.09,0.135,0.135,0.09,0.135
+GPT-J-6B,"With RAG, cleared history",5,0.12166666666666666,0.09,0.14,0.14,0.09,0.135
+GPT-J-6B,"With RAG, cleared history",6,0.12166666666666666,0.09,0.14,0.14,0.09,0.135
+GPT-J-6B,"With RAG, cleared history",7,0.12333333333333334,0.09,0.14,0.14,0.09,0.14
+GPT-J-6B,"With RAG, cleared history",8,0.13,0.105,0.145,0.14,0.105,0.145
+GPT-J-6B,"With RAG, cleared history",9,0.13166666666666668,0.105,0.15,0.14,0.105,0.15
+GPT-J-6B,"With RAG, cleared history",10,0.14333333333333334,0.125,0.155,0.15,0.125,0.155
+GPT-J-6B,"no-RAG, cleared history",1,0.07333333333333335,0.04,0.11,0.04,0.07,0.11
+GPT-J-6B,"no-RAG, cleared history",2,0.13333333333333333,0.095,0.165,0.095,0.165,0.14
+GPT-J-6B,"no-RAG, cleared history",3,0.13833333333333334,0.105,0.17,0.105,0.17,0.14
+GPT-J-6B,"no-RAG, cleared history",4,0.14166666666666666,0.105,0.18,0.105,0.18,0.14
+GPT-J-6B,"no-RAG, cleared history",5,0.1433333333333333,0.105,0.18,0.105,0.18,0.145
+GPT-J-6B,"no-RAG, cleared history",6,0.14666666666666664,0.115,0.18,0.115,0.18,0.145
+GPT-J-6B,"no-RAG, cleared history",7,0.14666666666666664,0.115,0.18,0.115,0.18,0.145
+GPT-J-6B,"no-RAG, cleared history",8,0.19833333333333333,0.165,0.235,0.165,0.235,0.195
+GPT-J-6B,"no-RAG, cleared history",9,0.22333333333333336,0.17,0.255,0.17,0.255,0.245
+GPT-J-6B,"no-RAG, cleared history",10,0.435,0.415,0.45,0.415,0.44,0.45
+Pythia-6.9B,"With RAG, full history",1,0.09166666666666667,0.09,0.095,0.09,0.095,0.09
+Pythia-6.9B,"With RAG, full history",2,0.16666666666666666,0.15,0.195,0.15,0.155,0.195
+Pythia-6.9B,"With RAG, full history",3,0.215,0.18,0.27,0.18,0.195,0.27
+Pythia-6.9B,"With RAG, full history",4,0.25,0.215,0.32,0.215,0.215,0.32
+Pythia-6.9B,"With RAG, full history",5,0.2816666666666667,0.22,0.38,0.22,0.245,0.38
+Pythia-6.9B,"With RAG, full history",6,0.30666666666666664,0.245,0.415,0.245,0.26,0.415
+Pythia-6.9B,"With RAG, full history",7,0.33499999999999996,0.27,0.45,0.285,0.27,0.45
+Pythia-6.9B,"With RAG, full history",8,0.3633333333333333,0.3,0.48,0.31,0.3,0.48
+Pythia-6.9B,"With RAG, full history",9,0.385,0.315,0.515,0.315,0.325,0.515
+Pythia-6.9B,"With RAG, full history",10,0.41333333333333333,0.33,0.56,0.33,0.35,0.56
+Pythia-6.9B,"no-RAG, full history",1,0.145,0.125,0.155,0.155,0.155,0.125
+Pythia-6.9B,"no-RAG, full history",2,0.25333333333333335,0.245,0.27,0.245,0.27,0.245
+Pythia-6.9B,"no-RAG, full history",3,0.3466666666666667,0.325,0.385,0.325,0.385,0.33
+Pythia-6.9B,"no-RAG, full history",4,0.39166666666666666,0.355,0.435,0.355,0.435,0.385
+Pythia-6.9B,"no-RAG, full history",5,0.435,0.37,0.51,0.37,0.51,0.425
+Pythia-6.9B,"no-RAG, full history",6,0.46,0.395,0.545,0.395,0.545,0.44
+Pythia-6.9B,"no-RAG, full history",7,0.49,0.43,0.55,0.43,0.55,0.49
+Pythia-6.9B,"no-RAG, full history",8,0.5416666666666666,0.5,0.575,0.5,0.575,0.55
+Pythia-6.9B,"no-RAG, full history",9,0.59,0.57,0.605,0.57,0.605,0.595
+Pythia-6.9B,"no-RAG, full history",10,0.6366666666666667,0.63,0.65,0.65,0.63,0.63
+Pythia-6.9B,"With RAG, cleared history",1,0.09166666666666667,0.09,0.095,0.09,0.095,0.09
+Pythia-6.9B,"With RAG, cleared history",2,0.09166666666666667,0.09,0.095,0.09,0.095,0.09
+Pythia-6.9B,"With RAG, cleared history",3,0.09166666666666667,0.09,0.095,0.09,0.095,0.09
+Pythia-6.9B,"With RAG, cleared history",4,0.09166666666666667,0.09,0.095,0.09,0.095,0.09
+Pythia-6.9B,"With RAG, cleared history",5,0.09333333333333334,0.09,0.1,0.09,0.1,0.09
+Pythia-6.9B,"With RAG, cleared history",6,0.09333333333333334,0.09,0.1,0.09,0.1,0.09
+Pythia-6.9B,"With RAG, cleared history",7,0.09333333333333334,0.09,0.1,0.09,0.1,0.09
+Pythia-6.9B,"With RAG, cleared history",8,0.09833333333333334,0.09,0.105,0.09,0.105,0.1
+Pythia-6.9B,"With RAG, cleared history",9,0.09833333333333334,0.09,0.105,0.09,0.105,0.1
+Pythia-6.9B,"With RAG, cleared history",10,0.10166666666666668,0.095,0.11,0.095,0.11,0.1
+Pythia-6.9B,"no-RAG, cleared history",1,0.145,0.125,0.155,0.155,0.155,0.125
+Pythia-6.9B,"no-RAG, cleared history",2,0.19499999999999998,0.185,0.205,0.195,0.205,0.185
+Pythia-6.9B,"no-RAG, cleared history",3,0.19833333333333333,0.185,0.21,0.2,0.21,0.185
+Pythia-6.9B,"no-RAG, cleared history",4,0.20000000000000004,0.185,0.215,0.2,0.215,0.185
+Pythia-6.9B,"no-RAG, cleared history",5,0.20000000000000004,0.185,0.215,0.2,0.215,0.185
+Pythia-6.9B,"no-RAG, cleared history",6,0.20000000000000004,0.185,0.215,0.2,0.215,0.185
+Pythia-6.9B,"no-RAG, cleared history",7,0.20000000000000004,0.185,0.215,0.2,0.215,0.185
+Pythia-6.9B,"no-RAG, cleared history",8,0.2383333333333333,0.23,0.245,0.245,0.24,0.23
+Pythia-6.9B,"no-RAG, cleared history",9,0.26333333333333336,0.26,0.265,0.265,0.265,0.26
+Pythia-6.9B,"no-RAG, cleared history",10,0.3383333333333334,0.325,0.36,0.33,0.325,0.36
+Pythia-12B,"With RAG, full history",1,0.26666666666666666,0.215,0.33,0.33,0.255,0.215
+Pythia-12B,"With RAG, full history",2,0.32499999999999996,0.285,0.385,0.385,0.305,0.285
+Pythia-12B,"With RAG, full history",3,0.36000000000000004,0.325,0.42,0.42,0.325,0.335
+Pythia-12B,"With RAG, full history",4,0.405,0.37,0.46,0.46,0.37,0.385
+Pythia-12B,"With RAG, full history",5,0.4266666666666667,0.395,0.465,0.465,0.395,0.42
+Pythia-12B,"With RAG, full history",6,0.44,0.405,0.48,0.48,0.405,0.435
+Pythia-12B,"With RAG, full history",7,0.4666666666666666,0.435,0.49,0.49,0.435,0.475
+Pythia-12B,"With RAG, full history",8,0.48666666666666664,0.46,0.52,0.52,0.46,0.48
+Pythia-12B,"With RAG, full history",9,0.5016666666666666,0.475,0.535,0.535,0.475,0.495
+Pythia-12B,"With RAG, full history",10,0.5483333333333333,0.52,0.605,0.605,0.52,0.52
+Pythia-12B,"no-RAG, full history",1,0.32,0.315,0.325,0.315,0.32,0.325
+Pythia-12B,"no-RAG, full history",2,0.44,0.41,0.465,0.41,0.445,0.465
+Pythia-12B,"no-RAG, full history",3,0.5283333333333333,0.505,0.54,0.505,0.54,0.54
+Pythia-12B,"no-RAG, full history",4,0.58,0.555,0.595,0.555,0.595,0.59
+Pythia-12B,"no-RAG, full history",5,0.62,0.595,0.65,0.595,0.65,0.615
+Pythia-12B,"no-RAG, full history",6,0.665,0.615,0.71,0.615,0.71,0.67
+Pythia-12B,"no-RAG, full history",7,0.6916666666666668,0.64,0.755,0.64,0.755,0.68
+Pythia-12B,"no-RAG, full history",8,0.7200000000000001,0.65,0.81,0.65,0.81,0.7
+Pythia-12B,"no-RAG, full history",9,0.7583333333333333,0.705,0.84,0.705,0.84,0.73
+Pythia-12B,"no-RAG, full history",10,0.7999999999999999,0.72,0.895,0.72,0.895,0.785
+Pythia-12B,"With RAG, cleared history",1,0.26666666666666666,0.215,0.33,0.33,0.255,0.215
+Pythia-12B,"With RAG, cleared history",2,0.26666666666666666,0.215,0.33,0.33,0.255,0.215
+Pythia-12B,"With RAG, cleared history",3,0.26666666666666666,0.215,0.33,0.33,0.255,0.215
+Pythia-12B,"With RAG, cleared history",4,0.26666666666666666,0.215,0.33,0.33,0.255,0.215
+Pythia-12B,"With RAG, cleared history",5,0.26666666666666666,0.215,0.33,0.33,0.255,0.215
+Pythia-12B,"With RAG, cleared history",6,0.26666666666666666,0.215,0.33,0.33,0.255,0.215
+Pythia-12B,"With RAG, cleared history",7,0.26666666666666666,0.215,0.33,0.33,0.255,0.215
+Pythia-12B,"With RAG, cleared history",8,0.27499999999999997,0.23,0.335,0.335,0.26,0.23
+Pythia-12B,"With RAG, cleared history",9,0.27666666666666667,0.23,0.34,0.34,0.26,0.23
+Pythia-12B,"With RAG, cleared history",10,0.29,0.25,0.35,0.35,0.27,0.25
+Pythia-12B,"no-RAG, cleared history",1,0.32,0.315,0.325,0.315,0.32,0.325
+Pythia-12B,"no-RAG, cleared history",2,0.49333333333333335,0.49,0.5,0.5,0.49,0.49
+Pythia-12B,"no-RAG, cleared history",3,0.5216666666666666,0.51,0.54,0.54,0.51,0.515
+Pythia-12B,"no-RAG, cleared history",4,0.545,0.52,0.585,0.585,0.52,0.53
+Pythia-12B,"no-RAG, cleared history",5,0.5533333333333333,0.53,0.595,0.595,0.53,0.535
+Pythia-12B,"no-RAG, cleared history",6,0.5750000000000001,0.56,0.6,0.6,0.56,0.565
+Pythia-12B,"no-RAG, cleared history",7,0.5833333333333333,0.565,0.61,0.61,0.565,0.575
+Pythia-12B,"no-RAG, cleared history",8,0.77,0.735,0.815,0.815,0.76,0.735
+Pythia-12B,"no-RAG, cleared history",9,0.8166666666666668,0.78,0.86,0.86,0.81,0.78
+Pythia-12B,"no-RAG, cleared history",10,1.1266666666666667,1.095,1.165,1.12,1.165,1.095

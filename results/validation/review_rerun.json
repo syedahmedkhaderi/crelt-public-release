@@ -1,0 +1,21 @@
+{
+  "originals": {
+    "vm1_files": 471,
+    "vm2_files": 1591,
+    "vm1_older_edits": 2,
+    "changed": 0
+  },
+  "cpu": {
+    "status": "complete",
+    "conversations": 39600,
+    "arm_logs": 198,
+    "stricter_seed42_ratios": {
+      "gptj6b": 0.883720930232558,
+      "pythia12b": 1.098814229249012,
+      "pythia69b": 0.9285714285714286
+    },
+    "text_marker_count": 0
+  },
+  "complete_filler_arms": 18,
+  "default_study_arms": 224
+}

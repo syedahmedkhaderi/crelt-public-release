@@ -1,0 +1,13 @@
+model,rag,count,verdict
+gptj6b,False,C_T_N,step
+gptj6b,False,C_T_S,step
+gptj6b,True,C_T_N,step
+gptj6b,True,C_T_S,step
+pythia12b,False,C_T_N,step
+pythia12b,False,C_T_S,step
+pythia12b,True,C_T_N,step
+pythia12b,True,C_T_S,step
+pythia69b,False,C_T_N,step
+pythia69b,False,C_T_S,step
+pythia69b,True,C_T_N,step
+pythia69b,True,C_T_S,step

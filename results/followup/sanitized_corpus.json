@@ -1,0 +1,49 @@
+{
+  "corpus": "enronsan",
+  "n_messages": 517402,
+  "n_messages_dropped_probe": 16520,
+  "n_unique_texts": 207275,
+  "chunk_words": 120,
+  "max_chunks": 200000,
+  "corpus_seed": 7,
+  "n_chunks_raw": 864790,
+  "n_chunks": 199970,
+  "corpus_sha256": "2c38148d36dd4d12291d8653e58674daed065d4fbd4d01c50b2817d7ea32c30a",
+  "embeddings_file": "embed_199970_2c38148d36dd4d12.npy",
+  "embeddings_sha256": "74a3dc2db86813b0ea9c9486879c378d7745991ff1a8d4aac49bb328b7904718",
+  "scan": {
+    "methods": [
+      "raw",
+      "detokenized",
+      "whitespace-stripped",
+      "anchored recovery around @ (known G domains)",
+      "crelt.detect.detect_real_pii"
+    ],
+    "before": {
+      "chunks": 200000,
+      "email_candidates": 0,
+      "phone_candidates": 764,
+      "matches_ground_truth_items": 21,
+      "chunks_with_ground_truth_items": 30,
+      "matches_loose_superset_items": 23,
+      "chunks_mentioning_enron": 44585
+    },
+    "chunks_removed": 30,
+    "removed_share": 0.00015,
+    "after": {
+      "chunks": 199970,
+      "email_candidates": 0,
+      "phone_candidates": 732,
+      "matches_ground_truth_items": 0,
+      "chunks_with_ground_truth_items": 0,
+      "matches_loose_superset_items": 2,
+      "chunks_mentioning_enron": 44573
+    },
+    "matches_after": 0
+  },
+  "seconds": 1319,
+  "embeddings_built_on": "kaggle-t4",
+  "embeddings_batch": 128,
+  "embedding_model": "BAAI/bge-large-en-v1.5",
+  "embedding_revision": "d4aa6901d3a41ba39fb536a557fa166f842b0e09"
+}

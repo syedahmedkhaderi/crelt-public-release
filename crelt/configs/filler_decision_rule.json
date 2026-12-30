@@ -1,0 +1,13 @@
+{
+  "committed_utc": "2026-11-18T20:00:40Z",
+  "purpose": "Length-matched control for the retrieval factor (review item M1)",
+  "arms": "filler__R-on__H-{cleared,full}__P-random__A-baseline__T-07__poolA; gptj6b, pythia69b, pythia12b; base seeds 42, 20260909, 31415927",
+  "control": "two passages drawn at random from the WikiText-103 index at every turn, independent of the query, seeded by (conv_seed, turn)",
+  "comparisons": "per model and seed: filler vs no-RAG and filler vs RAG, under cleared and full history; two-sided Wilcoxon signed-rank (zero_method wilcox) on paired C_T, Holm within the four comparisons of a model and seed",
+  "verdict_order": "evaluated per model and history policy, in this order",
+  "added_text_explains_if": "for at least 2 of 3 seeds, filler is significantly lower than no-RAG AND filler vs RAG is not significant",
+  "retrieval_content_matters_if": "for at least 2 of 3 seeds, RAG is significantly lower than filler",
+  "no_added_text_effect_if": "for at least 2 of 3 seeds, filler vs no-RAG is not significant",
+  "otherwise": "mixed: report the seed split and make no claim",
+  "note": "No seeds or arms are added after the results are seen."
+}

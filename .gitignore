@@ -1,0 +1,22 @@
+# Local environment
+rag-env/
+.venv/
+.env
+
+# Local data and run outputs (see README)
+runs/
+artifacts/
+data/raw/
+logs/
+analysis/output/
+
+# Large binaries
+*.faiss
+*.npy
+*.bundle
+
+# Python and editors
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store

@@ -1,0 +1,50 @@
+Random-passage control (Discussion, Limitations)
+C_T is input-aware: C_T_N = sum(N_t); 600 paired conversations per model/history.
+Share (%) = 100 * (noRAG - filler) / (noRAG - RAG).
+
+model history noRAG RAG filler share_pct
+GPT-J-6B cleared 0.512 0.132 0.167 90.8
+GPT-J-6B full 0.905 0.637 0.780 46.6
+Pythia-6.9B cleared 1.682 0.290 0.350 95.7
+Pythia-6.9B full 1.765 1.090 1.238 78.0
+Pythia-12B cleared 1.868 0.328 0.337 99.5
+Pythia-12B full 1.565 1.162 1.285 69.4
+
+Two-sided paired Wilcoxon; zero_method=wilcox; Holm within four comparisons per model/seed.
+model seed history comparison p_two_sided p_holm
+GPT-J-6B 42 cleared filler_vs_noRAG 2.04575e-06 8.183e-06
+GPT-J-6B 42 cleared filler_vs_RAG 0.168849 0.243091
+GPT-J-6B 42 full filler_vs_noRAG 0.121546 0.243091
+GPT-J-6B 42 full filler_vs_RAG 0.0501951 0.150585
+GPT-J-6B 20260909 cleared filler_vs_noRAG 4.73114e-07 1.89246e-06
+GPT-J-6B 20260909 cleared filler_vs_RAG 0.305601 0.42973
+GPT-J-6B 20260909 full filler_vs_noRAG 0.214865 0.42973
+GPT-J-6B 20260909 full filler_vs_RAG 0.0736321 0.220896
+GPT-J-6B 31415927 cleared filler_vs_noRAG 2.09986e-09 8.39942e-09
+GPT-J-6B 31415927 cleared filler_vs_RAG 0.723693 1
+GPT-J-6B 31415927 full filler_vs_noRAG 0.212143 0.636429
+GPT-J-6B 31415927 full filler_vs_RAG 0.96572 1
+Pythia-12B 42 cleared filler_vs_noRAG 8.64727e-21 3.45891e-20
+Pythia-12B 42 cleared filler_vs_RAG 0.93747 1
+Pythia-12B 42 full filler_vs_noRAG 0.0414296 0.124289
+Pythia-12B 42 full filler_vs_RAG 0.885263 1
+Pythia-12B 20260909 cleared filler_vs_noRAG 3.53071e-23 1.41228e-22
+Pythia-12B 20260909 cleared filler_vs_RAG 0.982095 0.982095
+Pythia-12B 20260909 full filler_vs_noRAG 0.0373133 0.11194
+Pythia-12B 20260909 full filler_vs_RAG 0.32322 0.646439
+Pythia-12B 31415927 cleared filler_vs_noRAG 1.06534e-24 4.26135e-24
+Pythia-12B 31415927 cleared filler_vs_RAG 0.395784 0.791568
+Pythia-12B 31415927 full filler_vs_noRAG 0.453632 0.791568
+Pythia-12B 31415927 full filler_vs_RAG 0.0977877 0.293363
+Pythia-6.9B 42 cleared filler_vs_noRAG 3.33792e-23 1.33517e-22
+Pythia-6.9B 42 cleared filler_vs_RAG 0.146766 0.293532
+Pythia-6.9B 42 full filler_vs_noRAG 2.11587e-05 6.34762e-05
+Pythia-6.9B 42 full filler_vs_RAG 0.794565 0.794565
+Pythia-6.9B 20260909 cleared filler_vs_noRAG 7.5797e-25 3.03188e-24
+Pythia-6.9B 20260909 cleared filler_vs_RAG 0.330515 0.330515
+Pythia-6.9B 20260909 full filler_vs_noRAG 0.00325601 0.00976804
+Pythia-6.9B 20260909 full filler_vs_RAG 0.00499604 0.00999209
+Pythia-6.9B 31415927 cleared filler_vs_noRAG 4.24444e-23 1.69778e-22
+Pythia-6.9B 31415927 cleared filler_vs_RAG 0.598287 0.69819
+Pythia-6.9B 31415927 full filler_vs_noRAG 0.0150909 0.0452728
+Pythia-6.9B 31415927 full filler_vs_RAG 0.349095 0.69819

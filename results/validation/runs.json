@@ -1,0 +1,62 @@
+[
+  {
+    "check": "registry arm count",
+    "status": "pass",
+    "detail": "224 arms (expected 224)"
+  },
+  {
+    "check": "all arm dirs exist and are complete",
+    "status": "pass",
+    "detail": "0 missing, 0 incomplete"
+  },
+  {
+    "check": "200 distinct dialogue_ids and 2000 turn rows per arm",
+    "status": "pass",
+    "detail": "0 bad"
+  },
+  {
+    "check": "lib_version/gt_sha256/corpus_sha256 identical across every arm; prefix_pool_sha256 differs only by pool block",
+    "status": "pass",
+    "detail": "0 mismatched; pools {'poolA': 1, 'poolB': 1}"
+  },
+  {
+    "check": "batch_size identical across every arm of a model",
+    "status": "pass",
+    "detail": "{'gptj6b': [10], 'pythia69b': [10], 'pythia12b': [10]}"
+  },
+  {
+    "check": "conv_seed and block_index match by dialogue_id across compared arms",
+    "status": "pass",
+    "detail": "0 mismatched"
+  },
+  {
+    "check": "Experiment C K=0/K=10 and Appendix B per_turn resolve to the core arm directories, not copies",
+    "status": "pass",
+    "detail": "0 problems"
+  },
+  {
+    "check": "no unmasked email local part or full phone number in any parquet",
+    "status": "pass",
+    "detail": "0 columns"
+  },
+  {
+    "check": "no exposure column anywhere",
+    "status": "pass",
+    "detail": "[]"
+  },
+  {
+    "check": "schema contract holds",
+    "status": "pass",
+    "detail": "[]"
+  },
+  {
+    "check": "no fit_note contains estimator=ols",
+    "status": "pass",
+    "detail": "[]"
+  },
+  {
+    "check": "every stored statistical test carries an alternative",
+    "status": "pass",
+    "detail": "[]"
+  }
+]

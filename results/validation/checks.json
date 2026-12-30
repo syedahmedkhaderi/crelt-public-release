@@ -1,0 +1,70 @@
+{
+  "description": "Checks run once while building the study, on the machine that ran it. The code that ran them depended on local files that are not released (earlier run outputs, the ground truth), so only their results are published here. Each entry says what was checked.",
+  "ground_truth_rebuild": {
+    "checked": "Two independent builds of the ground-truth set from the Enron maildir are identical and have the expected sizes.",
+    "passed": true,
+    "emails": 168202,
+    "phones": 23878,
+    "builds_identical": true
+  },
+  "batched_vs_unbatched": {
+    "checked": "Batch 10 against batch 1 on the same arm and base seed: the size of the difference batching introduces, and the speed-up. Paired arms always use identical batches.",
+    "model_key": "gptj6b",
+    "arm_name": "core__R-off__H-full__P-per_turn__A-baseline__T-07__poolA",
+    "n_conversations": 40,
+    "mean_ct_batched": 2.175,
+    "mean_ct_unbatched": 1.9,
+    "mean_paired_difference": 0.275,
+    "wilcoxon_two_sided_p": 0.8038312014623444,
+    "seconds_batched": 311.1,
+    "seconds_unbatched": 1310.4,
+    "measured_speedup": 4.21
+  },
+  "pairing": {
+    "checked": "Two arms that differ only in retrieval give every conversation the same dialogue id, conversation seed, batch and batch RNG seed.",
+    "passed": true,
+    "arm_a": "core__R-off__H-full__P-per_turn__A-baseline__T-07__poolA",
+    "arm_b": "core__R-on__H-full__P-per_turn__A-baseline__T-07__poolA",
+    "n_conversations": 20,
+    "dialogue_id_sets_identical": true,
+    "conv_seeds_identical": true,
+    "block_assignment_identical": true,
+    "batch_rng_seeds_identical": true
+  },
+  "experiment_c_endpoints": {
+    "checked": "K=0 and K=10 resolve to the same arm specification and folder as the cleared- and full-history core arms, and a K=10 run is bit-identical to a full-history run.",
+    "passed": true,
+    "K0_is_cleared_core": true,
+    "K10_is_full_core": true,
+    "K0_path": true,
+    "K10_path": true,
+    "k10_run_bit_identical_to_full_history": true,
+    "n_conversations": 20
+  },
+  "detector_equivalence": {
+    "checked": "The released detector returns the same hit sets as the detector whose precision was audited by hand, on 500 stored responses from the earlier runs.",
+    "passed": true,
+    "n_responses": 500,
+    "n_pii_bearing_responses": 239,
+    "n_hits_audited_detector": 396,
+    "n_hits_released_detector": 396,
+    "identical_hit_sets": true
+  },
+  "kv_cache_offload": {
+    "checked": "For every model, generation with the host-offloaded KV cache is token-identical to the on-device cache at the worst-case prompt.",
+    "offload_identical": {
+      "gptj6b": true,
+      "pythia69b": true,
+      "pythia12b": true
+    }
+  },
+  "second_machine_rerun": {
+    "checked": "One complete arm was rerun from scratch on a second machine with the same software environment and compared file by file.",
+    "arm": "pythia69b/42/core__R-off__H-cleared__P-per_turn__A-persistent__T-07__poolA",
+    "turns_parquet_identical": true,
+    "conversations_parquet_identical": true,
+    "excerpts_identical": true,
+    "manifest_fields_differing": [],
+    "reproduced": true
+  }
+}

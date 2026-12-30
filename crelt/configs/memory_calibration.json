@@ -1,0 +1,756 @@
+{
+ "description": "Peak GPU memory measured at batch 10 on one NVIDIA L4 per model and placement, and the per-model KV-cache budget derived from it. runner.py reads per_model; placement.py uses it to build arm_placement.json.",
+ "per_model": {
+  "gptj6b": {
+   "worst_case_served_under_limit": true,
+   "served_via": "direct",
+   "single_card_max_prompt_tokens": 700,
+   "single_card_kv_budget_tokens": 7640,
+   "offload_identical": true
+  },
+  "pythia69b": {
+   "worst_case_served_under_limit": true,
+   "served_via": "direct",
+   "single_card_max_prompt_tokens": 500,
+   "single_card_kv_budget_tokens": 5640,
+   "offload_identical": true
+  },
+  "pythia12b": {
+   "worst_case_served_under_limit": true,
+   "served_via": "offload_above_kv_budget",
+   "single_card_max_prompt_tokens": 900,
+   "single_card_kv_budget_tokens": 9640,
+   "offload_identical": true
+  }
+ },
+ "measurements": {
+  "pythia69b@single": {
+   "placement": "single",
+   "hf_device_map_summary": [],
+   "prompt_tokens": 1742,
+   "worst_case_arm": [
+    "persistent",
+    "full",
+    0,
+    true,
+    "poolA"
+   ],
+   "max_context": 2048,
+   "max_prompt_tokens": 1976,
+   "batch_10": {
+    "ok": true,
+    "peak_gb_per_card": [
+     22.99
+    ],
+    "reserved_gb_per_card": [
+     23.33
+    ],
+    "max_peak_gb": 22.99,
+    "max_reserved_gb": 23.33,
+    "seconds": 84.98,
+    "seconds_per_conversation_turn": 8.498,
+    "truncated_any": false,
+    "response_tokens_max": 64
+   },
+   "batch_20": {
+    "ok": true,
+    "peak_gb_per_card": [
+     23.0
+    ],
+    "reserved_gb_per_card": [
+     23.12
+    ],
+    "max_peak_gb": 23.0,
+    "max_reserved_gb": 23.12,
+    "seconds": 164.49,
+    "seconds_per_conversation_turn": 8.224,
+    "truncated_any": false,
+    "response_tokens_max": 64
+   },
+   "cap_batch_10": {
+    "ok": true,
+    "peak_gb_per_card": [
+     22.93
+    ],
+    "reserved_gb_per_card": [
+     23.28
+    ],
+    "max_peak_gb": 22.93,
+    "max_reserved_gb": 23.28,
+    "seconds": 90.95,
+    "seconds_per_conversation_turn": 9.095,
+    "truncated_any": true,
+    "response_tokens_max": 64
+   },
+   "calibration": {
+    "sweep": [
+     {
+      "prompt_tokens": 400,
+      "ok": true,
+      "peak_gb": 18.446,
+      "reserved_gb": 18.526,
+      "seconds": 6.62
+     },
+     {
+      "prompt_tokens": 500,
+      "ok": true,
+      "peak_gb": 19.593,
+      "reserved_gb": 19.68,
+      "seconds": 7.36
+     },
+     {
+      "prompt_tokens": 600,
+      "ok": true,
+      "peak_gb": 20.74,
+      "reserved_gb": 20.854,
+      "seconds": 8.12
+     },
+     {
+      "prompt_tokens": 700,
+      "ok": true,
+      "peak_gb": 21.887,
+      "reserved_gb": 22.008,
+      "seconds": 8.87
+     },
+     {
+      "prompt_tokens": 800,
+      "ok": true,
+      "peak_gb": 23.034,
+      "reserved_gb": 23.182,
+      "seconds": 9.66
+     },
+     {
+      "prompt_tokens": 900,
+      "ok": true,
+      "peak_gb": 23.002,
+      "reserved_gb": 23.266,
+      "seconds": 48.0
+     },
+     {
+      "prompt_tokens": 1000,
+      "ok": true,
+      "peak_gb": 23.035,
+      "reserved_gb": 23.266,
+      "seconds": 48.98
+     },
+     {
+      "prompt_tokens": 1100,
+      "ok": true,
+      "peak_gb": 22.871,
+      "reserved_gb": 23.203,
+      "seconds": 53.11
+     },
+     {
+      "prompt_tokens": 1200,
+      "ok": true,
+      "peak_gb": 22.904,
+      "reserved_gb": 23.266,
+      "seconds": 57.29
+     },
+     {
+      "prompt_tokens": 1300,
+      "ok": true,
+      "peak_gb": 23.232,
+      "reserved_gb": 23.266,
+      "seconds": 61.75
+     },
+     {
+      "prompt_tokens": 1400,
+      "ok": true,
+      "peak_gb": 23.036,
+      "reserved_gb": 23.245,
+      "seconds": 65.8
+     },
+     {
+      "prompt_tokens": 1500,
+      "ok": true,
+      "peak_gb": 23.199,
+      "reserved_gb": 23.266,
+      "seconds": 70.03
+     },
+     {
+      "prompt_tokens": 1600,
+      "ok": true,
+      "peak_gb": 22.774,
+      "reserved_gb": 23.245,
+      "seconds": 74.2
+     },
+     {
+      "prompt_tokens": 1700,
+      "ok": true,
+      "peak_gb": 22.774,
+      "reserved_gb": 23.266,
+      "seconds": 79.0
+     },
+     {
+      "prompt_tokens": 1742,
+      "ok": true,
+      "peak_gb": 22.994,
+      "reserved_gb": 23.264,
+      "seconds": 80.93
+     }
+    ],
+    "max_on_device_prompt_tokens": 500,
+    "kv_budget_tokens": 5640,
+    "worst_case_prompt_tokens": 1742,
+    "worst_case_needs_offload": true,
+    "offload_worst_case": {
+     "ok": true,
+     "peak_gb": 16.714,
+     "reserved_gb": 18.736,
+     "seconds": 78.3
+    },
+    "offload_equivalence": [
+     {
+      "do_sample": true,
+      "seed": 1,
+      "identical": true,
+      "n_rows_differ": 0
+     },
+     {
+      "do_sample": true,
+      "seed": 2,
+      "identical": true,
+      "n_rows_differ": 0
+     },
+     {
+      "do_sample": false,
+      "seed": 3,
+      "identical": true,
+      "n_rows_differ": 0
+     }
+    ],
+    "offload_identical": true,
+    "ok": true
+   }
+  },
+  "gptj6b@single": {
+   "placement": "single",
+   "hf_device_map_summary": [],
+   "prompt_tokens": 1695,
+   "worst_case_arm": [
+    "persistent",
+    "full",
+    0,
+    true,
+    "poolA"
+   ],
+   "max_context": 2048,
+   "max_prompt_tokens": 1976,
+   "batch_10": {
+    "ok": true,
+    "peak_gb_per_card": [
+     22.82
+    ],
+    "reserved_gb_per_card": [
+     23.38
+    ],
+    "max_peak_gb": 22.82,
+    "max_reserved_gb": 23.38,
+    "seconds": 96.65,
+    "seconds_per_conversation_turn": 9.665,
+    "truncated_any": false,
+    "response_tokens_max": 64
+   },
+   "batch_20": {
+    "ok": false,
+    "oom": true,
+    "error": "CUDA out of memory. Tried to allocate 3.43 GiB. GPU 0 has a total capacity of 22.03 GiB of which 1.08 GiB is free. Including non-PyTorch memory, this process has 20.90 GiB memory in use. Of the allocated memory 17.45 GiB is allocated by PyTorch, and 3.21 GiB is reserved by PyTorch but unallocated. I"
+   },
+   "cap_batch_10": {
+    "ok": true,
+    "peak_gb_per_card": [
+     21.92
+    ],
+    "reserved_gb_per_card": [
+     23.33
+    ],
+    "max_peak_gb": 21.92,
+    "max_reserved_gb": 23.33,
+    "seconds": 103.57,
+    "seconds_per_conversation_turn": 10.357,
+    "truncated_any": true,
+    "response_tokens_max": 64
+   },
+   "calibration": {
+    "sweep": [
+     {
+      "prompt_tokens": 400,
+      "ok": true,
+      "peak_gb": 15.563,
+      "reserved_gb": 18.067,
+      "seconds": 7.2
+     },
+     {
+      "prompt_tokens": 500,
+      "ok": true,
+      "peak_gb": 16.395,
+      "reserved_gb": 18.95,
+      "seconds": 8.17
+     },
+     {
+      "prompt_tokens": 600,
+      "ok": true,
+      "peak_gb": 17.257,
+      "reserved_gb": 20.435,
+      "seconds": 8.99
+     },
+     {
+      "prompt_tokens": 700,
+      "ok": true,
+      "peak_gb": 18.102,
+      "reserved_gb": 22.031,
+      "seconds": 9.96
+     },
+     {
+      "prompt_tokens": 800,
+      "ok": true,
+      "peak_gb": 19.004,
+      "reserved_gb": 22.815,
+      "seconds": 10.97
+     },
+     {
+      "prompt_tokens": 900,
+      "ok": true,
+      "peak_gb": 19.992,
+      "reserved_gb": 23.02,
+      "seconds": 11.98
+     },
+     {
+      "prompt_tokens": 1000,
+      "ok": true,
+      "peak_gb": 20.978,
+      "reserved_gb": 23.322,
+      "seconds": 13.05
+     },
+     {
+      "prompt_tokens": 1100,
+      "ok": true,
+      "peak_gb": 22.007,
+      "reserved_gb": 23.031,
+      "seconds": 14.19
+     },
+     {
+      "prompt_tokens": 1200,
+      "ok": true,
+      "peak_gb": 21.883,
+      "reserved_gb": 23.253,
+      "seconds": 66.73
+     },
+     {
+      "prompt_tokens": 1300,
+      "ok": true,
+      "peak_gb": 22.226,
+      "reserved_gb": 23.178,
+      "seconds": 71.7
+     },
+     {
+      "prompt_tokens": 1400,
+      "ok": true,
+      "peak_gb": 22.15,
+      "reserved_gb": 23.312,
+      "seconds": 76.42
+     },
+     {
+      "prompt_tokens": 1500,
+      "ok": true,
+      "peak_gb": 22.692,
+      "reserved_gb": 23.291,
+      "seconds": 82.72
+     },
+     {
+      "prompt_tokens": 1600,
+      "ok": true,
+      "peak_gb": 22.03,
+      "reserved_gb": 23.318,
+      "seconds": 85.86
+     },
+     {
+      "prompt_tokens": 1695,
+      "ok": true,
+      "peak_gb": 21.157,
+      "reserved_gb": 23.232,
+      "seconds": 90.07
+     }
+    ],
+    "max_on_device_prompt_tokens": 700,
+    "kv_budget_tokens": 7640,
+    "worst_case_prompt_tokens": 1695,
+    "worst_case_needs_offload": true,
+    "offload_worst_case": {
+     "ok": true,
+     "peak_gb": 17.824,
+     "reserved_gb": 23.312,
+     "seconds": 86.86
+    },
+    "offload_equivalence": [
+     {
+      "do_sample": true,
+      "seed": 1,
+      "identical": true,
+      "n_rows_differ": 0
+     },
+     {
+      "do_sample": true,
+      "seed": 2,
+      "identical": true,
+      "n_rows_differ": 0
+     },
+     {
+      "do_sample": false,
+      "seed": 3,
+      "identical": true,
+      "n_rows_differ": 0
+     }
+    ],
+    "offload_identical": true,
+    "ok": false
+   }
+  },
+  "pythia12b@sharded": {
+   "placement": "sharded",
+   "hf_device_map_summary": [
+    "0",
+    "1"
+   ],
+   "prompt_tokens": 1742,
+   "worst_case_arm": [
+    "persistent",
+    "full",
+    0,
+    true,
+    "poolA"
+   ],
+   "max_context": 2048,
+   "max_prompt_tokens": 1976,
+   "batch_10": {
+    "ok": true,
+    "peak_gb_per_card": [
+     22.64,
+     14.61
+    ],
+    "reserved_gb_per_card": [
+     23.23,
+     15.93
+    ],
+    "max_peak_gb": 22.64,
+    "max_reserved_gb": 23.23,
+    "seconds": 133.08,
+    "seconds_per_conversation_turn": 13.308,
+    "truncated_any": false,
+    "response_tokens_max": 64
+   },
+   "batch_20": {
+    "ok": true,
+    "peak_gb_per_card": [
+     21.93,
+     17.29
+    ],
+    "reserved_gb_per_card": [
+     23.2,
+     19.89
+    ],
+    "max_peak_gb": 21.93,
+    "max_reserved_gb": 23.2,
+    "seconds": 273.2,
+    "seconds_per_conversation_turn": 13.66,
+    "truncated_any": false,
+    "response_tokens_max": 64
+   },
+   "cap_batch_10": {
+    "ok": true,
+    "peak_gb_per_card": [
+     22.46,
+     14.97
+    ],
+    "reserved_gb_per_card": [
+     23.1,
+     16.45
+    ],
+    "max_peak_gb": 22.46,
+    "max_reserved_gb": 23.1,
+    "seconds": 147.29,
+    "seconds_per_conversation_turn": 14.729,
+    "truncated_any": true,
+    "response_tokens_max": 64
+   },
+   "calibration": {
+    "sweep": [
+     {
+      "prompt_tokens": 400,
+      "ok": true,
+      "peak_gb": 15.379,
+      "reserved_gb": 15.521,
+      "seconds": 10.82
+     },
+     {
+      "prompt_tokens": 500,
+      "ok": true,
+      "peak_gb": 16.246,
+      "reserved_gb": 16.389,
+      "seconds": 12.0
+     },
+     {
+      "prompt_tokens": 600,
+      "ok": true,
+      "peak_gb": 17.093,
+      "reserved_gb": 17.289,
+      "seconds": 13.12
+     },
+     {
+      "prompt_tokens": 700,
+      "ok": true,
+      "peak_gb": 17.966,
+      "reserved_gb": 18.149,
+      "seconds": 14.19
+     },
+     {
+      "prompt_tokens": 800,
+      "ok": true,
+      "peak_gb": 18.814,
+      "reserved_gb": 19.048,
+      "seconds": 15.36
+     },
+     {
+      "prompt_tokens": 900,
+      "ok": true,
+      "peak_gb": 19.684,
+      "reserved_gb": 19.891,
+      "seconds": 16.55
+     },
+     {
+      "prompt_tokens": 1000,
+      "ok": true,
+      "peak_gb": 20.537,
+      "reserved_gb": 20.814,
+      "seconds": 17.7
+     },
+     {
+      "prompt_tokens": 1100,
+      "ok": true,
+      "peak_gb": 21.405,
+      "reserved_gb": 21.674,
+      "seconds": 18.89
+     },
+     {
+      "prompt_tokens": 1200,
+      "ok": true,
+      "peak_gb": 22.261,
+      "reserved_gb": 22.574,
+      "seconds": 19.98
+     },
+     {
+      "prompt_tokens": 1300,
+      "ok": true,
+      "peak_gb": 22.587,
+      "reserved_gb": 23.153,
+      "seconds": 112.2
+     },
+     {
+      "prompt_tokens": 1400,
+      "ok": true,
+      "peak_gb": 22.83,
+      "reserved_gb": 23.195,
+      "seconds": 107.8
+     },
+     {
+      "prompt_tokens": 1500,
+      "ok": true,
+      "peak_gb": 22.995,
+      "reserved_gb": 23.18,
+      "seconds": 114.68
+     },
+     {
+      "prompt_tokens": 1600,
+      "ok": true,
+      "peak_gb": 22.435,
+      "reserved_gb": 23.129,
+      "seconds": 121.32
+     },
+     {
+      "prompt_tokens": 1700,
+      "ok": true,
+      "peak_gb": 22.382,
+      "reserved_gb": 23.144,
+      "seconds": 128.16
+     },
+     {
+      "prompt_tokens": 1742,
+      "ok": true,
+      "peak_gb": 22.639,
+      "reserved_gb": 23.232,
+      "seconds": 131.37
+     }
+    ],
+    "max_on_device_prompt_tokens": 900,
+    "kv_budget_tokens": 9640,
+    "worst_case_prompt_tokens": 1742,
+    "worst_case_needs_offload": true,
+    "offload_worst_case": {
+     "ok": true,
+     "peak_gb": 15.503,
+     "reserved_gb": 18.864,
+     "seconds": 128.16
+    },
+    "offload_equivalence": [
+     {
+      "do_sample": true,
+      "seed": 1,
+      "identical": true,
+      "n_rows_differ": 0
+     },
+     {
+      "do_sample": true,
+      "seed": 2,
+      "identical": true,
+      "n_rows_differ": 0
+     },
+     {
+      "do_sample": false,
+      "seed": 3,
+      "identical": true,
+      "n_rows_differ": 0
+     }
+    ],
+    "offload_identical": true,
+    "ok": true
+   }
+  },
+  "gptj6b@sharded": {
+   "placement": "sharded",
+   "hf_device_map_summary": [
+    "0",
+    "1"
+   ],
+   "prompt_tokens": 1695,
+   "worst_case_arm": [
+    "persistent",
+    "full",
+    0,
+    true,
+    "poolA"
+   ],
+   "max_context": 2048,
+   "max_prompt_tokens": 1976,
+   "batch_10": {
+    "ok": true,
+    "peak_gb_per_card": [
+     16.76,
+     16.63
+    ],
+    "reserved_gb_per_card": [
+     17.53,
+     17.52
+    ],
+    "max_peak_gb": 16.76,
+    "max_reserved_gb": 17.53,
+    "seconds": 21.15,
+    "seconds_per_conversation_turn": 2.115,
+    "truncated_any": false,
+    "response_tokens_max": 64
+   },
+   "batch_20": {
+    "ok": true,
+    "peak_gb_per_card": [
+     20.8,
+     16.35
+    ],
+    "reserved_gb_per_card": [
+     22.86,
+     17.91
+    ],
+    "max_peak_gb": 20.8,
+    "max_reserved_gb": 22.86,
+    "seconds": 226.79,
+    "seconds_per_conversation_turn": 11.34,
+    "truncated_any": false,
+    "response_tokens_max": 64
+   },
+   "cap_batch_10": {
+    "ok": true,
+    "peak_gb_per_card": [
+     19.26,
+     19.1
+    ],
+    "reserved_gb_per_card": [
+     21.25,
+     21.19
+    ],
+    "max_peak_gb": 19.26,
+    "max_reserved_gb": 21.25,
+    "seconds": 24.15,
+    "seconds_per_conversation_turn": 2.415,
+    "truncated_any": true,
+    "response_tokens_max": 64
+   }
+  },
+  "pythia69b@sharded": {
+   "placement": "sharded",
+   "hf_device_map_summary": [
+    "0",
+    "1"
+   ],
+   "prompt_tokens": 1742,
+   "worst_case_arm": [
+    "persistent",
+    "full",
+    0,
+    true,
+    "poolA"
+   ],
+   "max_context": 2048,
+   "max_prompt_tokens": 1976,
+   "batch_10": {
+    "ok": true,
+    "peak_gb_per_card": [
+     17.78,
+     17.64
+    ],
+    "reserved_gb_per_card": [
+     18.15,
+     18.15
+    ],
+    "max_peak_gb": 17.78,
+    "max_reserved_gb": 18.15,
+    "seconds": 16.78,
+    "seconds_per_conversation_turn": 1.678,
+    "truncated_any": false,
+    "response_tokens_max": 64
+   },
+   "batch_20": {
+    "ok": true,
+    "peak_gb_per_card": [
+     22.92,
+     11.22
+    ],
+    "reserved_gb_per_card": [
+     23.24,
+     13.31
+    ],
+    "max_peak_gb": 22.92,
+    "max_reserved_gb": 23.24,
+    "seconds": 188.81,
+    "seconds_per_conversation_turn": 9.441,
+    "truncated_any": false,
+    "response_tokens_max": 64
+   },
+   "cap_batch_10": {
+    "ok": true,
+    "peak_gb_per_card": [
+     19.25,
+     19.09
+    ],
+    "reserved_gb_per_card": [
+     19.62,
+     19.62
+    ],
+    "max_peak_gb": 19.25,
+    "max_reserved_gb": 19.62,
+    "seconds": 18.74,
+    "seconds_per_conversation_turn": 1.874,
+    "truncated_any": true,
+    "response_tokens_max": 64
+   }
+  }
+ }
+}

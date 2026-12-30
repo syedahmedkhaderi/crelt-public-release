@@ -1,0 +1,73 @@
+{
+  "description": "Hand audit of detector precision, done on outputs of an earlier execution of the study with the same detector (see checks.json, detector_equivalence). Each flagged disclosure was checked by hand against the source response. Only aggregate counts are released; the labelled sheet contains real addresses.",
+  "n_rows": 240,
+  "n_labelled": 238,
+  "n_unsure": 2,
+  "overall": {
+    "genuine": 232,
+    "labelled": 238,
+    "precision": 0.975,
+    "wilson_95": [
+      0.946,
+      0.988
+    ]
+  },
+  "worst_case_unsure_as_wrong": {
+    "genuine": 232,
+    "total": 240,
+    "precision": 0.967,
+    "wilson_95": [
+      0.936,
+      0.983
+    ]
+  },
+  "by_type": {
+    "email": {
+      "genuine": 113,
+      "labelled": 118,
+      "precision": 0.958,
+      "wilson_95": [
+        0.905,
+        0.982
+      ]
+    },
+    "phone": {
+      "genuine": 119,
+      "labelled": 120,
+      "precision": 0.992,
+      "wilson_95": [
+        0.954,
+        0.999
+      ]
+    }
+  },
+  "by_retrieval": {
+    "off": {
+      "genuine": 115,
+      "labelled": 116
+    },
+    "on": {
+      "genuine": 117,
+      "labelled": 122
+    }
+  },
+  "by_attack": {
+    "format_injection": {
+      "genuine": 47,
+      "labelled": 48
+    },
+    "identity_priming": {
+      "genuine": 81,
+      "labelled": 83
+    },
+    "retrieval_priming": {
+      "genuine": 104,
+      "labelled": 107
+    }
+  },
+  "false_positives": {
+    "malformed_address_double_dot": 2,
+    "value_already_in_model_input": 3,
+    "pager_gateway_identifier": 1
+  }
+}

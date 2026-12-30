@@ -1,0 +1,21 @@
+# Direct dependencies of crelt/ and analysis/, pinned to the versions
+# that ran the study (Python 3.10.17, two NVIDIA L4 GPUs, CUDA 12.4).
+#
+# torch 2.6.0 from PyPI is the CUDA 12.4 build on Linux. On other hardware,
+# install the matching build from https://pytorch.org/get-started/locally/
+# first. Reproducing the paper from results/ needs no GPU.
+
+torch==2.6.0
+transformers==4.45.2
+accelerate==0.34.2
+sentence-transformers==3.1.1
+huggingface-hub==0.25.2
+faiss-cpu==1.13.2
+
+numpy==1.26.4
+pandas==2.2.3
+pyarrow==24.0.0
+scipy==1.13.1
+statsmodels==0.14.6
+matplotlib==3.9.4
+tqdm==4.67.3

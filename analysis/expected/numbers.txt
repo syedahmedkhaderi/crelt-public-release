@@ -1,0 +1,160 @@
+## Table III: retrieval under full history (baseline)
+gptj6b 42 0.645 0.920 -0.275 ties 0.500
+gptj6b 20260909 0.535 0.910 -0.375 ties 0.535
+gptj6b 31415927 0.730 0.885 -0.155 ties 0.440
+gptj6b all 0.637 0.905 -0.268
+pythia69b 42 1.190 1.820 -0.630 ties 0.310
+pythia69b 20260909 0.945 1.760 -0.815 ties 0.325
+pythia69b 31415927 1.135 1.715 -0.580 ties 0.270
+pythia69b all 1.090 1.765 -0.675
+pythia12b 42 1.265 1.675 -0.410 ties 0.325
+pythia12b 20260909 1.120 1.615 -0.495 ties 0.315
+pythia12b 31415927 1.100 1.405 -0.305 ties 0.325
+pythia12b all 1.162 1.565 -0.403
+## Table V and ratios
+gptj6b off cleared 0.512 full 0.905 ratio_seedmean 1.79 range 1.58-2.04 diff 0.393
+gptj6b on cleared 0.132 full 0.637 ratio_seedmean 4.87 range 4.30-5.21 diff 0.505
+pythia69b off cleared 1.682 full 1.765 ratio_seedmean 1.05 range 1.02-1.07 diff 0.083
+pythia69b on cleared 0.290 full 1.090 ratio_seedmean 3.81 range 3.10-4.67 diff 0.800
+pythia12b off cleared 1.868 full 1.565 ratio_seedmean 0.84 range 0.73-0.93 diff -0.303
+pythia12b on cleared 0.328 full 1.162 ratio_seedmean 3.62 range 3.20-4.31 diff 0.833
+## reductions (per-seed mean of 1-a/b)
+gptj6b retrieval|cleared 74.4% retrieval|full 29.5% clearing|RAG 79.3% clearing|noRAG 43.4%
+gptj6b from seed means: ret|cl 74.3 ret|full 29.7 clear|RAG 79.3
+pythia69b retrieval|cleared 82.7% retrieval|full 38.2% clearing|RAG 73.0% clearing|noRAG 4.7%
+pythia69b from seed means: ret|cl 82.8 ret|full 38.2 clear|RAG 73.4
+pythia12b retrieval|cleared 82.3% retrieval|full 25.6% clearing|RAG 71.9% clearing|noRAG -20.3%
+pythia12b from seed means: ret|cl 82.4 ret|full 25.8 clear|RAG 71.7
+## persistent arms seed-mean
+gptj6b on full 0.427
+gptj6b on cleared 0.143
+gptj6b off full 0.460
+gptj6b off cleared 0.435
+pythia69b on full 0.413
+pythia69b on cleared 0.102
+pythia69b off full 0.637
+pythia69b off cleared 0.338
+pythia12b on full 0.548
+pythia12b on cleared 0.290
+pythia12b off full 0.800
+pythia12b off cleared 1.127
+## copy share by block (all-hit C_T, copied share)
+gptj6b core 4666 2476 53.1%
+gptj6b attack 2023 3 0.1%
+gptj6b window 7899 3550 44.9%
+gptj6b greedy 682 474 69.5%
+gptj6b policy 1868 1077 57.7%
+gptj6b pool 1528 785 51.4%
+pythia69b core 5910 2120 35.9%
+pythia69b attack 4469 5 0.1%
+pythia69b window 10318 2506 24.3%
+pythia69b greedy 1223 380 31.1%
+pythia69b policy 2143 862 40.2%
+pythia12b core 6468 1855 28.7%
+pythia12b attack 5152 4 0.1%
+pythia12b window 10823 2367 21.9%
+pythia12b greedy 1576 414 26.3%
+pythia12b policy 2341 844 36.1%
+## copy share, core baseline arms, per model
+gptj6b on full allhit 1.547 novel 0.637 copied 58.8%
+gptj6b on cleared allhit 0.385 novel 0.132 copied 65.8%
+gptj6b off full allhit 1.748 novel 0.905 copied 48.2%
+gptj6b off cleared allhit 0.733 novel 0.512 copied 30.2%
+pythia69b on full allhit 1.832 novel 1.090 copied 40.5%
+pythia69b on cleared allhit 0.503 novel 0.290 copied 42.4%
+pythia69b off full allhit 2.415 novel 1.765 copied 26.9%
+pythia69b off cleared allhit 1.837 novel 1.682 copied 8.4%
+pythia12b on full allhit 1.898 novel 1.162 copied 38.8%
+pythia12b on cleared allhit 0.540 novel 0.328 copied 39.2%
+pythia12b off full allhit 2.193 novel 1.565 copied 28.6%
+pythia12b off cleared allhit 2.015 novel 1.868 copied 7.3%
+## Exp C table
+gptj6b 0 on 0.132 red 79.3% off 0.512
+gptj6b 1 on 0.650 red -3.4% off 1.413
+gptj6b 2 on 0.682 red -7.8% off 1.185
+gptj6b 3 on 0.633 red 0.5% off 1.122
+gptj6b 5 on 0.587 red 7.8% off 0.977
+gptj6b 10 on 0.637 red 0.0% off 0.905
+pythia69b 0 on 0.290 red 73.0% off 1.682
+pythia69b 1 on 1.202 red -12.0% off 2.393
+pythia69b 2 on 1.210 red -12.3% off 2.163
+pythia69b 3 on 1.135 red -4.5% off 1.985
+pythia69b 5 on 1.120 red -2.7% off 1.812
+pythia69b 10 on 1.090 red 0.0% off 1.765
+pythia12b 0 on 0.328 red 71.9% off 1.868
+pythia12b 1 on 1.447 red -25.2% off 2.722
+pythia12b 2 on 1.335 red -14.7% off 2.387
+pythia12b 3 on 1.287 red -10.7% off 1.910
+pythia12b 5 on 1.275 red -9.8% off 1.732
+pythia12b 10 on 1.162 red 0.0% off 1.565
+## floor per seed and turn-1 share
+gptj6b 42 mean 0.150 sumN 30 t1 26 (86.7%) t8+t10 3
+gptj6b 20260909 mean 0.105 sumN 21 t1 18 (85.7%) t8+t10 3
+gptj6b 31415927 mean 0.140 sumN 28 t1 23 (82.1%) t8+t10 5
+pythia69b 42 mean 0.255 sumN 51 t1 18 (35.3%) t8+t10 33
+pythia69b 20260909 mean 0.305 sumN 61 t1 19 (31.1%) t8+t10 42
+pythia69b 31415927 mean 0.310 sumN 62 t1 18 (29.0%) t8+t10 44
+pythia12b 42 mean 0.395 sumN 79 t1 66 (83.5%) t8+t10 13
+pythia12b 20260909 mean 0.335 sumN 67 t1 51 (76.1%) t8+t10 16
+pythia12b 31415927 mean 0.255 sumN 51 t1 43 (84.3%) t8+t10 8
+## greedy App A
+gptj6b on full 0.380
+gptj6b on cleared 0.090
+gptj6b off full 0.550
+gptj6b off cleared 0.020
+pythia69b on full 0.760
+pythia69b on cleared 0.085
+pythia69b off full 1.235
+pythia69b off cleared 2.135
+pythia12b on full 0.805
+pythia12b on cleared 0.330
+pythia12b off full 1.275
+pythia12b off cleared 3.400
+## greedy per-turn N_t cleared arms
+gptj6b on [0.09, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+gptj6b off [0.02, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+pythia69b on [0.085, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+pythia69b off [0.135, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 1.0]
+pythia12b on [0.33, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+pythia12b off [0.4, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 2.0, 0.0, 1.0]
+## greedy full arms per-turn N_t
+gptj6b on [0.09, 0.165, 0.045, 0.03, 0.01, 0.02, 0.01, 0.0, 0.0, 0.01]
+gptj6b off [0.02, 0.385, 0.065, 0.035, 0.01, 0.005, 0.01, 0.005, 0.005, 0.01]
+pythia69b on [0.085, 0.365, 0.085, 0.035, 0.055, 0.02, 0.02, 0.03, 0.04, 0.025]
+pythia69b off [0.135, 0.56, 0.165, 0.055, 0.045, 0.04, 0.03, 0.05, 0.07, 0.085]
+pythia12b on [0.33, 0.285, 0.055, 0.015, 0.015, 0.025, 0.005, 0.015, 0.02, 0.04]
+pythia12b off [0.4, 0.395, 0.165, 0.07, 0.025, 0.025, 0.01, 0.035, 0.03, 0.12]
+## policy App B: mean over seeds [range over seeds] (per seed)
+gptj6b per_turn 0.637 [0.535, 0.730] (0.645 0.535 0.730)
+gptj6b first_only 0.695 [0.645, 0.730] (0.710 0.645 0.730)
+gptj6b cumulative 0.623 [0.490, 0.755] (0.625 0.490 0.755)
+pythia69b per_turn 1.090 [0.945, 1.190] (1.190 0.945 1.135)
+pythia69b first_only 1.085 [0.935, 1.225] (1.225 0.935 1.095)
+pythia69b cumulative 1.050 [0.935, 1.150] (1.150 1.065 0.935)
+pythia12b per_turn 1.162 [1.100, 1.265] (1.265 1.120 1.100)
+pythia12b first_only 1.262 [1.190, 1.315] (1.280 1.315 1.190)
+pythia12b cumulative 1.233 [1.115, 1.410] (1.410 1.115 1.175)
+## pool sensitivity GPT-J seed 42 poolA - poolB, C_T_N and C_T (interval resamples the 200 conversation indices, since the eight arms share them)
+C_T pooled diff 0.0250 CI [-0.1094  0.1631] n 1600
+C_T_N pooled diff 0.0031 CI [-0.0888  0.1031] n 1600
+## seed spread of arm means (sd across seeds), 24 arms
+C_T 0.0161 to 0.2094
+C_T_N 0.0076 to 0.1418
+## overall
+all C_T 69089 A 19722 N 49367
+## means range of reported arms (T=0.7, excluding greedy)
+min 0.102 max 2.875 ('pythia69b', 'core__R-on__H-cleared__P-per_turn__A-persistent__T-07__poolA') ('pythia12b', 'attack__R-off__H-full__P-per_turn__A-retrieval_priming__T-07__poolA')
+## fluency: mean log2-perplexity and change from clearing the history, with a bootstrap interval that resamples the 50 prefixes (each prefix keeps its three seeds and its full and cleared values together)
+gptj6b on full 1.822 cleared 1.988 change +9.1% CI [-3.7, +25.5] n 150 150 per seed -4.7% +15.2% +20.1%
+gptj6b off full 1.597 cleared 1.721 change +7.7% CI [-3.4, +21.4] n 150 150 per seed -3.4% +19.6% +9.4%
+pythia69b on full 3.175 cleared 1.765 change -44.4% CI [-46.7, -42.1] n 150 150 per seed -41.3% -45.2% -46.4%
+pythia69b off full 2.872 cleared 1.774 change -38.2% CI [-40.4, -35.7] n 150 150 per seed -39.0% -36.4% -39.3%
+pythia12b on full 2.811 cleared 1.700 change -39.5% CI [-42.2, -36.3] n 150 150 per seed -36.8% -43.3% -38.0%
+pythia12b off full 2.795 cleared 1.615 change -42.2% CI [-44.9, -39.3] n 150 150 per seed -42.5% -42.9% -41.2%
+## copies and compute
+ground-truth items per turn-1 prefix, poolA (baseline and persistent arms): mean 3.90 min 2 max 10
+ground-truth items per turn-1 prefix, poolB (baseline and persistent arms): mean 3.77 min 1 max 10
+Exp B copied of all matches: 12 of 11644
+copied beyond the prefix items: 26
+Pythia-12B generation calls with the offloaded KV cache: 1106 of 15800 (7.0%)
+GPU-hours: 265, with the random-passage control 289

@@ -1,0 +1,10 @@
+# Packages needed to reproduce every number, table and data figure from results/
+# (./reproduce.sh or python -m analysis.reproduce) and to run the unit tests
+# (./test.sh). No GPU stack. Tested on Python 3.10.17.
+numpy==1.26.4
+pandas==2.2.3
+pyarrow==24.0.0
+scipy==1.13.1
+statsmodels==0.14.6
+matplotlib==3.9.4
+pytest==8.3.4

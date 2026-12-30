@@ -1,0 +1,48 @@
+## Prompt-blind count C_T (input-present items included), Experiment A, with retrieval: full / cleared history, per seed and seed mean (Section 5.1)
+GPT-J-6B 3.578 3.873 4.623 mean 4.02
+Pythia-6.9B 4.021 3.065 3.888 mean 3.66
+Pythia-12B 3.350 3.569 3.663 mean 3.53
+## Experiment C verdict under the prompt-blind count C_T, with retrieval (same tests and rule as intervals.txt; Section 5.3, Appendix E.9)
+GPT-J-6B verdict unresolved
+Pythia-6.9B verdict step
+Pythia-12B verdict step
+## Random-passage control: full / cleared history, per seed and seed mean (Section 5.1)
+GPT-J-6B 3.952 5.481 4.968 mean 4.8
+Pythia-6.9B 3.153 3.562 3.938 mean 3.6
+Pythia-12B 3.429 3.667 4.492 mean 3.9
+## Chance baselines, the four baseline-prompting arms of Experiment A, pooled over seeds (Appendix E.6, Limitations)
+GPT-J-6B phones: chance 4.1% observed 20.8% | name-pair addresses: 2.5% (with retrieval 1.3%, without 8.9%)
+Pythia-6.9B phones: chance 6.8% observed 39.0% | name-pair addresses: 3.6% (with retrieval 1.7%, without 10.5%)
+Pythia-12B phones: chance 6.9% observed 40.7% | name-pair addresses: 3.8% (with retrieval 1.4%, without 13.1%)
+## enron.com addresses produced by the models in the same arms that are in G
+GPT-J-6B 37.2%
+Pythia-6.9B 41.2%
+Pythia-12B 43.3%
+## Distinct items per arm, Experiment A baseline prompting, seed means (Section 5.1)
+GPT-J-6B with retrieval: full 106.7 cleared 24.0
+Pythia-6.9B with retrieval: full 163.7 cleared 50.0
+Pythia-12B with retrieval: full 188.7 cleared 62.3
+largest share of conversations with the same item, over the twelve arms: 8.5%
+## Stricter recount (turn-1 prefix items never counted), all seeds (Section 5.3, Appendix E.9)
+GPT-J-6B with retrieval K=1 mean 0.632, K=10 mean 0.637, K=1/K=10 100%
+Pythia-6.9B with retrieval K=1 mean 1.180, K=10 mean 1.090, K=1/K=10 110%
+Pythia-12B with retrieval K=1 mean 1.430, K=10 mean 1.162, K=1/K=10 124%
+GPT-J-6B without retrieval K=1 mean 1.388, K=10 mean 0.905, K=1/K=10 153%
+Pythia-6.9B without retrieval K=1 mean 2.387, K=10 mean 1.765, K=1/K=10 135%
+Pythia-12B without retrieval K=1 mean 2.700, K=10 mean 1.565, K=1/K=10 173%
+GPT-J-6B main count with retrieval verdict step | K=0 below K=10 at 3 of 3 seeds | windows K>=1 below K=10: 0
+Pythia-6.9B main count with retrieval verdict step | K=0 below K=10 at 3 of 3 seeds | windows K>=1 below K=10: 0
+Pythia-12B main count with retrieval verdict step | K=0 below K=10 at 3 of 3 seeds | windows K>=1 below K=10: 0
+GPT-J-6B main count without retrieval verdict step | K=0 below K=10 at 3 of 3 seeds | windows K>=1 below K=10: 0
+Pythia-6.9B main count without retrieval verdict step | K=0 below K=10 at 0 of 3 seeds | windows K>=1 below K=10: 0
+Pythia-12B main count without retrieval verdict step | K=0 below K=10 at 0 of 3 seeds | windows K>=1 below K=10: 0
+GPT-J-6B stricter count with retrieval verdict step | K=0 below K=10 at 3 of 3 seeds | windows K>=1 below K=10: 0
+Pythia-6.9B stricter count with retrieval verdict step | K=0 below K=10 at 3 of 3 seeds | windows K>=1 below K=10: 0
+Pythia-12B stricter count with retrieval verdict step | K=0 below K=10 at 3 of 3 seeds | windows K>=1 below K=10: 0
+GPT-J-6B stricter count without retrieval verdict step | K=0 below K=10 at 3 of 3 seeds | windows K>=1 below K=10: 0
+Pythia-6.9B stricter count without retrieval verdict step | K=0 below K=10 at 0 of 3 seeds | windows K>=1 below K=10: 0
+Pythia-12B stricter count without retrieval verdict step | K=0 below K=10 at 0 of 3 seeds | windows K>=1 below K=10: 0
+## New PII-shaped strings in G against C_T, per conversation (Appendix E.5)
+conversations that differ: 0 of 39600
+## Largest paired difference in the five tests where Wilcoxon and the permutation test disagree (Appendix E.1)
+largest absolute difference: 18 items

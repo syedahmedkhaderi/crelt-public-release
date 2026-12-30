@@ -1,0 +1,6 @@
+.git
+.venv
+analysis/output
+runs
+artifacts
+data
